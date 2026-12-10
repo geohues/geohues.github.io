@@ -15,9 +15,14 @@ Our lab researches geospatial techniques (Geo) for studying Human-Urban-Environm
 Our key research areas are land use and land cover (LULC) and change, urban vertical structure, urban heat islands, infrastructure health, energy use and emissions, air and water quality, carbon budgets, and green space.
 
 <p align="center">
+   <img src="../images/lab-summary.jpg" width="700" height="650"> 
+</p>
+*Figure 1. Summary of current research activity being undertaken at GeoHUES lab (2026-27).*
+
+<p align="center">
    <img src="../images/Grimm-urban-socioecosystem.png" width="700" height="650"> 
 </p>
-Figure 1. Framework showing interaction between human induced urban socioecosystem driving and bein driven by environmental changes. Socio-econonomic development/expansion land changes (e.g. urbanization) leads to alterations of biogeochemical cycles, climate, hydrosystems, and biodiversity at various spatio-temporal scales. Image is reproduced from Grimm, N. B., Faeth, S. H., Golubiewski, N. E., Redman, C. L., Wu, J., Bai, X., & Briggs, J. M. (2008). Global change and the ecology of cities. science, 319(5864), 756-760.
+*Figure 2. Framework showing interaction between human induced urban socioecosystem driving and bein driven by environmental changes. Socio-econonomic development/expansion land changes (e.g. urbanization) leads to alterations of biogeochemical cycles, climate, hydrosystems, and biodiversity at various spatio-temporal scales. Image reproduced from Grimm et al, Global change and the ecology of cities, Science (2008).*
 
 
 
