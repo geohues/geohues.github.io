@@ -1,17 +1,12 @@
 ---
 permalink: /news/
-title : "News Gallery"
+title: "News Gallery"
+layout: archive
 author_profile: true
-redirect_from: 
 ---
 
-
-
-
- <!-- News  -->
-<p class="textsectionheader2"> </p>
-   <table width="100%">
-   <tbody>
+<table width="100%">
+  <tbody>
       <tr>
          <td width="15%"><p align="justify"><dt>2024 May 22</dt></p></td>
          <td width="85%" class="papertext">

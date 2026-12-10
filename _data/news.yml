@@ -1,0 +1,75 @@
+- date: 2024-05-22
+  title: Lab party and new interns
+  summary: >-
+    We celebrated Sarvjeet defending his MTech thesis, Aravind completing his internship,
+    and welcomed new interns Himani and Firose.
+  images:
+    - /images/news/2024/240522-1.jpg
+  image_alt: Lab party and new students
+
+- date: 2024-05-17
+  title: Visit by Dr Taveen Kapoor
+  summary: >-
+    Dr Taveen Kapoor, post-doctoral researcher at Washington University in St Louis,
+    presented his work on carbonaceous aerosol constituents and optical properties in India.
+  images:
+    - /images/news/2024/240517-1.jpg
+    - /images/news/2024/240517-2.jpg
+  image_alt: Visit by Dr Taveen Kapoor
+
+- date: 2024-05-14
+  title: UAV for landslide workshop
+  summary: >-
+    Dr Prakhar Misra gave a lecture titled "GNSS-datums-projections" at the UAV for
+    landslide workshop organized by the Geospatial Engineering Group.
+  images:
+    - /images/news/2024/240514-1.jpg
+    - /images/news/2024/240514-3.jpg
+  image_alt: UAV for landslide workshop
+
+- date: 2024-03-11
+  title: International Conference on Geomatics in Civil Engineering 2024
+  summary: >-
+    The conference was organized successfully with support from MTech students.
+    About 50 papers were presented, and Pallavi, Sarvjeet, and Aravind presented their work.
+  images:
+    - /images/news/2024/240312-1.jpg
+    - /images/news/2024/240312-2.jpg
+    - /images/news/2024/240311-1.jpg
+    - /images/news/2024/240311-2.jpg
+    - /images/news/2024/240311-3.jpg
+  image_alt: Conference photos
+  link: https://icgce-2024.iitr.ac.in/
+
+- date: 2024-03-06
+  title: Geospatial engineering laboratory exercises
+  summary: Students worked intensively with the total station in laboratory exercises.
+  images:
+    - /images/news/2024/240306-1.jpg
+  image_alt: Geospatial laboratory
+
+- date: 2024-02-01
+  title: Introduction seminar and New Year dinner
+  summary: We enjoyed an introduction seminar and a New Year dinner party together.
+  images:
+    - /images/news/2024/PXL_20240201.jpg
+  image_alt: Dinner party
+
+- date: 2024-01-01
+  title: Two global patents awarded
+  summary: >-
+    Our ground deformation early-warning system, developed for identifying precursors to
+    a major glacial lake outburst flood disaster in Nepal, received two global patents.
+  links:
+    - label: PCTJP2022026506
+      url: https://patents.google.com/patent/WO2024004215A1/ja?oq=PCTJP2022026506
+    - label: PCTJP2022026508
+      url: https://patents.google.com/patent/WO2024004216A1/ja?oq=PCTJP2022026508
+
+- date: 2023-09-18
+  title: Welcome and interactions with new and senior students
+  summary: Welcome and interactions with new and senior students at the Geospatial Engineering Group.
+  images:
+    - /images/news/2023/PXL-20230918-01.jpg
+    - /images/news/2023/PXL-20230918-02.jpg
+  image_alt: Welcome and student interactions
