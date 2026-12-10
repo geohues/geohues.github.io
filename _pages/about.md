@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Welcome to Geospatial for HUman Environment Systems (GeoHUES) lab"
+title: "GeoHUES Lab  (PI: Prakhar Misra)"
 excerpt: "About me"
 author_profile: true
 redirect_from: 

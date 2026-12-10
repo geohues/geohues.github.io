@@ -8,7 +8,7 @@ main:
     url: /members/  
 
   - title: "Publications"
-    url: /pubs_short/
+    url: /publications/
 
 
   - title: "Teaching"

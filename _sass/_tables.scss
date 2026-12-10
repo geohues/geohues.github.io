@@ -36,3 +36,25 @@ td {
 tr, td, th {
   vertical-align: middle;
 }
+
+.teaching-table {
+  border: 0;
+
+  tr,
+  td,
+  th {
+    border: 0;
+  }
+
+  td {
+    padding: 0.65em 0.5em;
+  }
+
+  tr:not(:last-child) td {
+    border-bottom: 1px solid $lighter-gray;
+  }
+
+  p {
+    margin: 0;
+  }
+}

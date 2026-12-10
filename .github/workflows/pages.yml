@@ -27,6 +27,14 @@ jobs:
           ruby-version: "3.3"
           bundler-cache: true
 
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate publications from LaTeX CV
+        run: python markdown_generator/parse_latex_publications.py
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

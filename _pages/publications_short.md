@@ -16,6 +16,11 @@ Detailed list of publications available over [here](/publications/)
   {% endfor %}</ol>
 -->
 
+# Patents
+2. Arya A., Pamungkas B., Chavan R., **Misra P.**; Ground Fluctuation Analysis Device and Ground Fluctuation Analysis Method Japan Patent Office Application Number **PCT/JP2022/26506**, 2022
+1. item Arya A., Pamungkas B., Chavan R., **Misra P.**; Ground Fluctuation Analysis Device and Ground Fluctuation Analysis Method Japan Patent Office Application Number **PCT/JP2022/26508**, 2022
+
+
 # Journals
 
 18. Sovisoth E., Kuntal V.S., **Misra P.**, Takeuchi W., Nagai K., [ Estimation of Year of Construction of Bridges in Cambodia by Analyzing the Landsat Normalized Difference Water Index ](https://www.mdpi.com/2412-3811/8/4/77), **Infrastructures**,  8, 77, 2023
@@ -36,15 +41,6 @@ Detailed list of publications available over [here](/publications/)
 3. **Misra P.**, Avtar R., Takeuchi W., [ Comparison of digital building height models extracted from AW3D, TanDEM-X, ASTER and SRTM digital surface model over Yangon city.  ](https://doi.org/10.3390/rs10122008), **Remote Sensing**, Vol 10(12), 2008, 2018
 2. **Misra P.**, Fujikawa A., Takeuchi W., [ Novel Decomposition Scheme for Characterizing Urban Air Quality with MODIS. ](https://doi.org/10.3390/rs9080812), **Remote Sensing**,  Vol 9(8), 812, 2017
 1. **Misra P.**, Takeuchi W., [ Air Quality Analysis Using Nighttime Light for Indian Urban Regions. ](https://doi.org/10.1088/1755-1315/37/1/012077), **Malaysian Journal of Remote Sensing and GIS**, Vol 5(2), 2016
-
-
-
-# Patents applied
-2. Arya A., Pamungkas B., Chavan R., **Misra P.**; Ground Fluctuation Analysis Device and Ground Fluctuation Analysis Method Japan Patent Office Application Number **PCT/JP2022/26506**, 2022
-1. item Arya A., Pamungkas B., Chavan R., **Misra P.**; Ground Fluctuation Analysis Device and Ground Fluctuation Analysis Method Japan Patent Office Application Number **PCT/JP2022/26508**, 2022
-
-
-
 
 # Conference and symposium proceedings
 
@@ -75,21 +71,6 @@ Detailed list of publications available over [here](/publications/)
 
 
 
-
-# Invited trainings given
-
-12. Misra P., 'Geospatial Data for Terrestrial Ecosystem Monitoring \& Hands-on-Training Session on Extraction of Building Phenotype', **3rd Global Land Programme Asia Conference 2021, Hokkaido University**, 17/09/2021|
-11. Misra P., 'Multi-temporal land-cover Classification using Cloud Platform', **Knowledge Sharing Symposium on Machine Learning and Deep Learning in Geoinformatics, Hokkaido University**, 01/12/2020|
-10. Misra P., 'Blue Carbon Mapping and Coastal Zone studies using GEE', **NASA SARI Remote Sensing Land Use change and Climate Impacts in Coastal Zone  Regional Science Training, Phuket, Thailand**, 17/12/2019|
-9. Misra P., 'Cloud based satellite image processing: Introduction to GEE', **5 International Conferences of Indonesian Society for Remote Sensing (ICOIRS), Bandung, Indonesia**, 17/09/2019|
-8. Misra P., 'Air quality monitoring and mapping with portable devices', **Suranaree University of Technology, Nakhon Ratchaseema, Thailand**, 15/05/2019|
-7. Misra P., 'Hands-on-training session on evaluating three-dimensional urban expansion in mega cities in Asia', **4 Open Science Meeting, Global Land Program, Bern, Switzerland**, 27/04/2019|
-6. Misra P., 'Remote Sensing Applications using Google Earth Engine', **26 International Symposium on Remote Sensing - ISPRS TC-W/8 Tutorial, Taipei, Taiwan**, 18/04/2019|
-5. Misra P., 'Citizen science workshop for mapping geolocated individual exposure to PM 2.5 using low-cost devices.', **1st IITK-UTokyo Workshop on PM2.5 Mapping using Low-cost Sensors, IIT Kanpur, India**, 02/05--02/07, 2019|
-4. Misra P., 'Classifying Landsat8 imagery using Google Earth Engine', **27 IIS Forum, The University of Tokyo, Tokyo, Japan**, 03/07--03/08, 2019|
-3. Misra P., 'Classifying Landsat8 imagery using Google Earth Engine and demonstration of portable PM$_2.5$ sensors', **Indian Institute of Technology-BHU, Varanasi, India**, 04/06/2019|
-2. Misra P., 'Google Earth Engine for Landsat imagery classification', **26 IIS Forum, The University of Tokyo, Tokyo, Japan**, 03/07--03/08, 2018|
-1. Misra P., 'Google Earth Engine for Landsat imagery classification', **26 IIS Forum, The University of Tokyo, Tokyo, Japan**, 03/07--03/08, 2018|
 
 # Presentation and seminar
 
