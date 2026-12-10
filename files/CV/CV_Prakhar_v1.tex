@@ -1,0 +1,939 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% "ModernCV" CV and Cover Letter
+% LaTeX Template
+% Version 1.2 (25/3/16)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Xavier Danaux (xdanaux@gmail.com) with modifications by:
+% Vel (vel@latextemplates.com)
+%
+% License:
+% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+%
+% Important note:
+% This template requires the moderncv.cls and .sty files to be in the same 
+% directory as this .tex file. These files provide the resume style and themes 
+% used for structuring the document.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[11pt,a4paper,sans]{moderncv} % Font sizes: 10, 11, or 12; paper sizes: a4paper, letterpaper, a5paper, legalpaper, executivepaper or landscape; font families: sans or roman
+
+\moderncvstyle{classic} % CV theme - options include: 'casual' (default), 'classic', 'oldstyle' and 'banking'
+\moderncvcolor{blue} % CV color - options include: 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
+%\usepackage[colorlinks = true,
+%linkcolor = blue,
+%urlcolor  = blue,
+%citecolor = blue,
+%anchorcolor = blue]{hyperref}
+
+\AtEndPreamble{
+\hypersetup{colorlinks = true,
+	linkcolor = blue,
+	urlcolor  = blue,
+	citecolor = blue,
+	anchorcolor = blue}
+}
+
+\usepackage{lipsum} % Used for inserting dummy 'Lorem ipsum' text into the template
+
+
+\usepackage{verbatim}
+
+\usepackage[scale=0.87]{geometry} % Reduce document margins
+%\setlength{\hintscolumnwidth}{3cm} % Uncomment to change the width of the dates column
+%\setlength{\makecvtitlenamewidth}{10cm} % For the 'classic' style, uncomment to adjust the width of the space allocated to your name
+\addtolength{\topmargin}{.28in}
+% Define \cvdoublecolumn, which sets its arguments in two columns without any labels
+
+\newcommand{\cvdoublecolumn}[2]{%
+	\cvitem[0.75em]{}{%
+		\begin{minipage}[t]{\listdoubleitemcolumnwidth}#1\end{minipage}%
+		\hfill%
+		\begin{minipage}[t]{\listdoubleitemcolumnwidth}#2\end{minipage}%
+	}%
+}
+
+
+% usage: \cvreference{name}{address line 1}{address line 2}{address line 3}{address line 4}{e-mail address}{phone number}
+% Everything but the name is optional
+% If \addresssymbol, \emailsymbol or \phonesymbol are specified, they will be used.
+% (Per default, \addresssymbol isn't specified, the other two are specified.)
+% If you don't like the symbols, remove them from the following code, including the tilde ~ (space).
+
+\newcommand{\cvreference}[7]{%
+	\textbf{#1}\newline% Name
+	\ifthenelse{\equal{#2}{}}{}{\addresssymbol~#2\newline}%
+	\ifthenelse{\equal{#3}{}}{}{#3\newline}%
+	\ifthenelse{\equal{#4}{}}{}{#4\newline}%
+	\ifthenelse{\equal{#5}{}}{}{#5\newline}%
+	\ifthenelse{\equal{#6}{}}{}{\emailsymbol~\texttt{#6}\newline}%
+	\ifthenelse{\equal{#7}{}}{}{\phonesymbol~#7}}
+
+
+
+%----------------------------------------------------------------------------------------
+%	NAME AND CONTACT INFORMATION SECTION
+%----------------------------------------------------------------------------------------
+
+\firstname{Prakhar} % Your first name
+\familyname{Misra} % Your last name
+
+% All information in this block is optional, comment out any lines you don't need
+\title{Assistant Professor, \newline{} Indian Institute of Technology Roorkee}
+\address{ Room F-17A, Geospatial Engineering Bldg.}{ IIT Roorkee, Roorkee, India 247-667} 
+%\phone{(000) 111 1112}
+%\fax{(000) 111 1113}
+%\email{prmis@synspective.com}
+\email{prakhar.misra@ce.iitr.ac.in}
+%\homepage{ \href{https://mprakhar.github.io/}{\textit{personal}} }{}
+\homepage{https://geohues.github.io/ }{}
+%\homepage{https://mprakhar.github.io}{}
+%\mobile{+81 70 4813 2297}
+\mobile{+91 92191 65559}
+% The first argument is the url for the clickable link, the second argument is the url displayed in the template - this allows special characters to be displayed such as the tilde in this example
+%\extrainfo{additional information}
+%\photo[70pt][0.4pt]{pictures/picture} % The first bracket is the picture height, the second is the thickness of the frame around the picture (0pt for no frame)
+
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+
+%----------------------------------------------------------------------------------------
+%	CURRICULUM VITAE
+%----------------------------------------------------------------------------------------
+
+\makecvtitle % Print the CV title
+
+
+%----------------------------------------------------------------------------------------
+%	Keywords
+%----------------------------------------------------------------------------------------
+
+Keywords: Remote sensing, Air pollution, Emission inventory, Low-cost sensors, Urban climate, Land-use change,  Urbanization,Transfer learning and Domain adaptation
+%, Social sensing, Low-cost portable sensors, Deep learning, Google Earth Engine, Open data
+
+
+
+
+%----------------------------------------------------------------------------------------
+%	WORK EXPERIENCE SECTION
+%----------------------------------------------------------------------------------------
+
+\section{Experience}
+
+\cventry{%2023/7 -
+Present }{\textsc{Indian Institute of Technology Roorkee} }{}{}{\emph{Assistant Professor, Civil Engineering Department}}{}
+%{Geospatial Engineering for Human-Urban-Environment Systems}
+
+\cventry{%2021/6 - 
+2023/7 }{\textsc{Synspective Inc.}}{Tokyo}{}{\emph{Chief Tech Lead (Applied Research)|  SAR Application Engineer}}{}
+%{Geo-spatio-temporal SAR-based solution development for infrastructure and forestry.}
+
+\cventry{%2020/4 - 
+2021/3}{\textsc{Research Institute for Humanity and Nature}}{Kyoto}{}{\emph{Researcher}}{}
+%{\textit{`Interdisciplinary study towards clean air, public health and sustainable agriculture: case of crop residue burning in India.'}}  }
+
+\cventry{%2019/10 - 
+2020/3}{\textsc{The University of Tokyo}}{}{}{\emph{Project Assistant Professor, Institute of Industrial Science}}
+{}
+
+\cventry{%2018/08 - 
+2019/10}{\textsc{The University of Tokyo}}{}{}{\emph{Project Researcher, Institute of Industrial Science}}{}
+%{Researching agromet cross comparison and validation for rice crop outlook in Thailand.}
+%Analyzed efficiency of solar energy exchange between stations in grid  
+%Designed and analyzed research survey to idnetify improvement and potential market.	
+
+
+\cventry{%2015/10 - 
+2016/12}{\textsc{Sony Computer Science Laboratories}}{}{Tokyo}{\emph{Research Assistant (part-time)}}{}
+%{Analyzed energy exchange efficiency in  \href{https://www.sony.com/electronics/open-energy-systems}{\textit{`Open Energy System'}} for decentralized solar PV grid. }
+%Analyzed efficiency of solar energy exchange between stations in grid  
+%Designed and analyzed research survey to idnetify improvement and potential market.	
+
+%------------------------------------------------
+
+\cventry{%2013/06 - 
+2015/02}{\textsc{Inductis}}{}{New Delhi}{\emph{Decision Science Analyst}}{}
+%{Predictive modeling of unsecuritized credit risk.} 
+% {Predictive modelling of credit card default and exposure using financial Big Data for unsecuritized credit risk at Barclays Bank US. Awarded `Best Team'and `Star Performer'} 
+%`Best Team of Quarter' 
+
+%------------------------------------------------
+%\cventry{Oct'16--present}{Radio Announcer}{NHK Broadcasting Service}{Tokyo}{}{Translating and announcing news and variety shows in Hindi. }	
+%------------------------------------------------
+
+%\cventry{%2011/05 - 
+%2011/06}{Bharat Petroleum Corporation Limited}{}{Mumbai}{\emph{Internship}}
+%{Performed energy audit and feasibility study for solar-wind-powered %renewable energy plant.}
+
+%	. Considered meterological factors, optimal roof utilization, ROI and subsidies.
+
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+
+\section{Education}
+% UT PHD
+\cventry{2015--2018 \textbf{PhD}}{The University of Tokyo, Japan (Civil Engineering)}{\newline \emph{Analyzing Impact of Socio-economic Growth and Land-use Change on Urban Air Quality in India}} {}{}{} 
+%{GPA 3.7/4. Advisor:  Dr. Wataru Takeuchi}{}{}%Arguments not required can be left empty% 
+
+\cventry{2008--2013 \textbf{B.Tech-M.Tech} }{ Indian Institute of Technology Kanpur, India (Civil Engineering)}{\newline MTech specialization in Geoinformatics, titled: \emph{Multi-resolution Segmentation Based Classification of Polarimetric SAR Imagery}}{}{}{}
+%{\newline  BTech CPI 6.7/10, MTech CPI 8.8/10. Advisor: Dr. Onkar Dikshit}{}{}
+
+%\cventry{2012--2013}{Indian Institute of Technology Kanpur (IITK), India}{\newline Master of Technology - Civil Engineering }{}{Specialized in Geoinformatics}{\textit{}}
+% IITK MTech
+%\cventry{2008--2012}{Indian Institute of Technology Kanpur (IITK), India}{\newline Bachelor of Technology - Civil Engineering }{}{}{\textit{}}
+
+
+%\section{Doctoral Thesis}
+%
+%\cvitem{Title}{\emph{Analyzing Impact of Socio-economic Growth and Land-use Change on Urban Air quality in India }}
+%\cvitem{Supervisor}{Dr. Wataru TAKEUCHI, Professor, The University of Tokyo}
+%
+%\section{Masters Thesis}
+%
+%\cvitem{Title}{\emph{Multi-resolution Segmentation Based Classification of Polarimetric SAR Imagery }}
+%\cvitem{Supervisor}{Dr. Onkar DIKSHIT, Professor, IIT Kanpur}
+%%\cvitem{Description}{Developed open-source algorithm for PolSAR segmentation with classification accuracy 83.4\%}
+
+
+%----------------------------------------------------------------------------------------
+%	Patents 
+%----------------------------------------------------------------------------------------
+\section{Patents}
+\begin{enumerate}
+
+\item Arya A., Pamungkas B., Chavan R., \textbf{Misra P.}; Ground Fluctuation Analysis Device and Ground Fluctuation Analysis Method Japan Patent Office Application Number \emph{GRANTED: CT/JP2022/26506}, Published on 2024/1/4.
+
+\item Arya A., Pamungkas B., Chavan R., \textbf{Misra P.}; Ground Fluctuation Analysis Device and Ground Fluctuation Analysis Method Japan Patent Office Application Number \emph{GRANTED: PCT/JP2022/26508}, Published on 2024/1/4.
+
+
+\end{enumerate}
+
+%----------------------------------------------------------------------------------------
+%	Publications
+%----------------------------------------------------------------------------------------
+
+\section{Publications (peer-reviewed) (h-index 15, \href{https://scholar.google.com/citations?user=ESzGQk0AAAAJ&hl=en} {\textit{GoogleScholar}})}
+\begin{enumerate}
+
+%19
+\item \textbf{Misra P.}, Hayashida S., Moriayama M., Araki H.; Limitations of interpreting orbiting satellite-based fire detection for crop residue burning: Has rice straw burning in northwest India decreased in recent years? \href{https://www.sciencedirect.com/science/article/pii/S1569843226003341} {\textit{ International Journal of Applied Earth Observation and Geoinformation}}, 152 (2026). \textbf{[Q1-IF 8.6]}
+
+
+%19
+\item Mangaraj P., Matsumi Y.,  [and 21 others, including \textbf{Misra P.}]; Weak coupling of observed surface PM2.5 in Delhi-NCR with rice crop residue burning in Punjab and Haryana \href{https://www.nature.com/articles/s41612-025-00901-8} {\textit{npj Climate and Atmospheric Science}} , 8, 1, (2025). \textbf{[Q1-IF 8.4]}
+
+%18
+\item Sakti A.D., Anggraini T.S., Ihsan K.T., \textbf{Misra P.}, Nguyen T.T.N., Pradhan B., Wenten I.G.,  Hadi P.O.,  Wikantika K.; Multi-Air Pollution Risk Assessment in Southeast Asia Region Using Integrated Remote Sensing and Socio-Economic Data Products \href{https://www.sciencedirect.com/science/article/pii/S0048969722059241} {\textit{Science of Total Environment}} , 854, 158825, (2023). \textbf{[Q1-IF 8]}
+
+%17
+\item Sovisoth E., Kuntal V.S., \textbf{Misra P.}, Takeuchi W., Nagai K.; Estimation of Year of Construction of Bridges in Cambodia by Analyzing the Landsat Normalized Difference Water Index \href{https://www.mdpi.com/2412-3811/8/4/77} {\textit{Infrastructures}} , 8, 77, (2023). \textbf{[Q2-IF 2.9]}
+
+
+%16
+\item Nitta K., \textbf{Misra P.}, Hayashida S.; Intercomparison of Tropospheric Nitrogen Dioxide over Indian Subcontinent Observed by TROPOMI and OMI.
+\href{https://doi.org/10.11440/rssj.42.36}{\textit{Journal of The Remote Sensing Society of Japan}}, 42, 36-50, (2022). \textbf{RSSJ Paper Encouragement Award}
+
+%15
+\item \textbf{Misra P.}, Takigawa M., Khatri P., Dhaka S.K., Dimri A.P., Yamaji K., Kajino M., Takeuchi W., Imasu R., Patra P.K., Hayashida S.; NO2 Concentration and Emission change detection during COVID-19 restrictions in North India.
+\href{https://doi.org/10.1038/s41598-021-87673-2}{\textit{Nature Scientific Reports}}, 11, 9800, (2021). \textbf{[Q1-IF 4.9]} 
+
+%14
+\item  Nguyen T.T.Q, Takeuchi W., \textbf{Misra P.}, Hayashida S.; Emission mapping of key sectors in Ho Chi Minh city, Vietnam using satellite derived urban land-use data. \href{https://doi.org/10.5194/acp-21-2795-2021} {\textit{Atmospheric Chemistry and Physics}}, 21, 2795-2818, (2021). \textbf{[Q1-IF 5.1]} 
+
+
+%13
+\item Rahman M.M., Avtar R., Ahmed S., Inostroza L., \textbf{Misra P.}, Kumar P., Takeuchi W., Surjan A., Saito O.; Does Building Development in Dhaka Comply Land Use Zoning? Analysis Using Nighttime Light and Digital Building Heights.
+\href{https://doi.org/10.1007/s11625-021-00923-0} 
+{\textit{Sustainability Science}}, 16, 1323-1340, (2021). \textbf{[Q1-IF 5.3]} 
+
+%12
+\item Khatri P., Hayasaka T., Holben B., Tripathi S.N., \textbf{Misra P.}, Patra P.K., Hayashida S., Dumka U.C.; Aerosol loading and radiation budget perturbations in densely populated and highly polluted Indo‐Gangetic Plain by COVID‐19: Influences on cloud properties and air temperature.
+\href{ https://doi.org/10.1029/2021GL093796}{\textit{Geophysical Research Letters}}, 48, 20, (2021). \textbf{[Q1-IF 4.6]} 
+
+%11
+\item   Avtar R., Kouser K., Kumar A.,  Singh D., \textbf{Misra P.}, Gupta A., Yunus A.P., Kumar P., Johnson B.A., Dasgupta R., Sahu N., Rimba A.B.; Remote Sensing for International Peace and Security: Its Role and Implications. \href{https://www.mdpi.com/2072-4292/13/3/439} {\textit{Remote Sensing}}, Vol 13(3), 439, (2021). \textbf{[Q1-IF 4.1]} 
+
+%10
+\item  Avtar R., Singh D., Umarhadi D.A., Yunus A.P., \textbf{Misra P.}, Desai P.N., Kouser A., Kurniawan T.A., Phanindra K.B.V.N.; Impact of COVID-19 Lockdown on the Fisheries Sector: A Case Study from Three Harbors in Western India. \href{https://doi.org/10.3390/rs13020183} {\textit{Remote Sensing}}, Vol 13(2), 183, (2021). \textbf{[Q1-IF 4.1]}  
+
+%9
+\item  \textbf{Misra P.}, Imasu R., Hayashida S., Ardhi A., Takeuchi W.; Mapping Brick Kilns to support Environmental Impact Studies around Delhi using Sentinel-2. \href{https://doi.org/10.3390/ijgi9090544}{\textit{ISPRS International Journal of Geo-Information}}, Vol 9(9), 544, (2020). \textbf{[Q1-IF 2.8]} 
+
+%8
+\item  Dhaka S.K., Chetna, Kumar V., Panwar V., Dimri A.P., Singh N., Patra P.K., Matsumi Y., Takigawa M., Nakayama T., Yamaji K., Kajino M., \textbf{Misra P.}, Hayashida S.; PM2.5 diminution and mist events over Delhi during the COVID-19 lockdown period: an interplay between the baseline pollution and meteorology. 
+\href{https://doi.org/10.1038/s41598-020-70179-8}{\textit{Nature Scientific Reports}}, 10, 13442, (2020). \textbf{[Q1-IF 4.9]} 
+
+
+%7
+\item  Rahman M.M., Avtar R., Yunus A.P., Dou J.,  \textbf{Misra P.}, Takeuchi W., Sahu N., Kumar P., Johnson B.A., Dasgupta R., Kharrazi A., Chakraborty S., Agustiono K.T.;  Monitoring Effect of Spatial Growth on Land Surface Temperature in Dhaka. \href{https://doi.org/10.3390/rs12071191}{\textit{Remote Sensing}},  Vol 12(7), 1191, (2020). \textbf{[Q1-IF 4.1]} 
+
+
+%5
+\item  \textbf{Misra P.}, Imasu R., Takeuchi W.; Impact of Urban Growth on Air Quality in Indian Cities Using Hierarchical Bayesian Approach. \href{https://doi.org/10.3390/atmos10090517}{\textit{Atmosphere}}, Vol 10(9), 517, (2019). \textbf{[Q2-IF 2.3]} 
+
+%4
+\item  Minh H.V.T., Avtar R., Mohan G., \textbf{Misra P.}, Kurasaki M.; Monitoring and Mapping of Rice Cropping Pattern in Flooding Area in the Vietnamese Mekong Delta Using Sentinel-1A Data: A Case of An Giang Province. \href{https://doi.org/10.3390/ijgi8050211}{\textit{ISPRS International Journal of Geo-Information}}, Vol 8(5), 211, (2019). \textbf{[Q1-IF 2.8]} 
+
+%3
+\item  \textbf{Misra P.}, Avtar R., Takeuchi W.; Comparison of digital building height models extracted from AW3D, TanDEM-X, ASTER and SRTM digital surface model over Yangon city. 
+\href{https://doi.org/10.3390/rs10122008}{\textit{Remote Sensing}}, Vol 10(12), 2008, (2018). \textbf{[Q1-IF 4.1]} 
+
+%2
+\item \textbf{Misra P.}, Fujikawa A., Takeuchi W.; Novel Decomposition Scheme for Characterizing Urban Air Quality with MODIS. \href{https://doi.org/10.3390/rs9080812}{\textit{Remote Sensing}},  Vol 9(8), 812, (2017). \textbf{[Q1-IF 4.1]} 
+
+%1
+\item  \textbf{Misra P.}, Takeuchi W.; Air Quality Analysis Using Nighttime Light for Indian Urban Regions. \href{https://doi.org/10.1088/1755-1315/37/1/012077}{\textit{Malaysian Journal of Remote Sensing and GIS}}, Vol 5(2), (2016).
+\end{enumerate}
+
+
+%\section{Publications (under review/preparation)}
+%\begin{enumerate}
+%\end{enumerate}
+
+
+
+
+
+%----------------------------------------------------------------------------------------
+%	Conference
+%----------------------------------------------------------------------------------------
+
+\section{Publications (conference)}
+\begin{enumerate}
+
+	%21
+	%\item Kajino M, Joseph C., Yamaji K.,  \textbf{Misra P.}, Ishikawa R., Takigawa M., Patra P., Hayashida S.; ニューデリーの大気質におけるパンジャブ野焼きとエアロゾル放射相互作用の影響 (Effects of Punjabi burning and aerosol radiation interactions on air quality in New Delhi). \emph{Meteorological Society of Japan Autumn Conference Proceedings}, online, Japan, 2021. %2021/04/30
+    
+    %42
+    \item Chaurasia P., Takeuchi W., \textbf{Misra P.}; Scale-Dependent Transferability and Predictor Limitations in Satellite-Based Ground-Level Ozone Estimation across the Indo-Gangetic Plain \emph{5$^{th}$International Symposium on One Health, One World}, Hanoi, Vietnam, 2026. %2026/11/26        
+    
+    %41
+    \item Singh B.P., \textbf{Misra P.}; Automated LiDAR Scan-to-BIM Verification Framework for Cradle-to-Gate Embodied Carbon in a Reinforced Concrete Building \emph{International Conference on Net Zero Carbon Built Environment (ICNZCBE 2026)}, Delhi, India, 2026. %2026/11/25    
+    
+    %40
+    \item Singh R.S., \textbf{Misra P.}; Optimising Pedestrian Thermal Comfort - A Physiological Shortest-Path Framework for  Microclimate-Aware Routing \emph{47$^{th}$ Asian Conference on Remote Sensing}, Delhi, India, 2026. %2026/10/15
+
+    %39
+    \item Prakriti, \textbf{Misra P.}; High-Resolution Air Temperature Mapping Over The Delhi Urban Agglomeration Using U-Net Based Downscaling Of ERA5-Land Data \emph{47$^{th}$ Asian Conference on Remote Sensing}, Delhi, India, 2026. %2026/10/14
+
+    %38
+    \item Alawadhi L., \textbf{Misra P.}; Cross-Attention Fusion and Knowledge Distillation of SAR and SAR-Derived Optical Representations for Cloud-Resilient Built-up Area Segmentation \emph{47$^{th}$ Asian Conference on Remote Sensing}, Delhi, India, 2026. %2026/10/13
+    
+    %37
+    \item \textbf{\underline{First prize - poster presentation}} Alawadhi L., \textbf{Misra P.};  Pratyaksh: SAR-2Optical Supervised CycleGAN for Image Translation. \emph{International Conference on Vision 2047 - Prosperous and Great Bharat 2.0}, IIT Roorkee, India, 2026. %2026/04/24-26
+
+    %36
+    \item Chaurasia P., \textbf{Misra P.}; Adaptive Satellite-Based Ozone Precursor Sensitivity Diagnostics Across the Indo-Gangetic Plain. \emph{33rd Institute of Industrial Science Forum Proceedings}, Tokyo, Japan, 2026. %2026/03/06
+
+    %35
+    \item Prakriti, \textbf{Misra P.}; Urban Heat Stress Under High Aerosol Conditions: A Multi-City Study over the Indo-Gangetic Plains. \emph{33rd Institute of Industrial Science Forum Proceedings}, Tokyo, Japan, 2026. %2026/03/06
+
+    %34
+    \item Thakur K., \textbf{Misra P.}; 3D Mapping of Architectural Heritage Site Using 2D Gaussian Splatting. \emph{33rd Institute of Industrial Science Forum Proceedings}, Tokyo, Japan, 2026. %2026/03/06
+
+    %33
+    \item \textbf{\underline{First prize - technical presentation}} Chaurasia P., \textbf{Misra P.};  Spatial distribution of ozone precursor sensitivity regimes over Delhi NCR: Insights from Sentinel-5P and spatial autocorrelation. \emph{10$^{th}$ Indian International Conference on Air Quality Management}, Delhi, India, 2025. %2025/12/18
+
+    %32
+    \item \textbf{\underline{Second prize - technical presentation}} Prakriti, \textbf{Misra P.};  Linkage between urban aerosol and urban heat across Indian cities. \emph{10$^{th}$ Indian International Conference on Air Quality Management}, Delhi, India, 2025. %2025/12/18
+
+    %31
+    \item Bisht M., Thakur K., Jain K., \textbf{Misra P.};  GIS and Lidar Based Viewshed Analsysis of Uncontrolled Intersections. \emph{4$^{th}$ International Symposium on One Health One World}, Roorkee, India, 2025. %2025/11/20
+
+    %30
+    \item Mehta A., Chaurasia P., Takeuchi W., Imasu R., \textbf{Misra P.}; Brick Kiln Detection using Geospatial Datasets: A Deep Learning Approach For Environmental Monitoring. \emph{4$^{th}$ International Symposium on One Health One World}, Roorkee, India, 2025. %2025/11/20
+
+    %29
+    \item Anwar S., \textbf{Misra P.};  A Dynamic Network Approach to Analyze the Impact of Crop Residue Burning on Urban Air Quality Using Time-Lagged Correlation. \emph{4$^{th}$ International Symposium on One Health One World}, Roorkee, India, 2025. %2025/11/20
+
+    %29
+    \item Raheja H., \textbf{Misra P.}; Remote Sensing-Based Assessment of Turbidity and Chlorophyll Variations in the  Ganga-Yamuna Rivers Sangam During the Kumbh Mela 2025. \emph{XII Scientific Assembly of International Association of Hydrological Sciences (IAHS 2025)}, Roorkee, India, 2025. %2025/10/06
+
+
+    %28
+    \item Prakriti, \textbf{Misra P.}; Urban Heat Island Intensity and Aerosol Optical Depth Patterns Across Diverse Climate Zones in Indian Cities. \emph{32nd Institute of Industrial Science Forum Proceedings}, Tokyo, Japan, 2025. %2025/03/07
+
+    %27
+    \item Anwar S., \textbf{Misra P.}; A remote sensing approach to analyze the impact of crop residue burning on urban air quality using fire characteristics and PM2.5 to CO Ratio. \emph{9$^{th}$India International Conference on Air Quality Management}, Chennai, India, 2024. %2023/07/17
+
+    %26
+    \item Mehta A., \textbf{Misra P.}; Deep Learning Based Brick Kiln Detection Using Sentinel-2 Imagery. \emph{9$^{th}$India International Conference on Air Quality Management}, Chennai, India, 2024. %2023/07/17
+
+    %26
+    \item Bansal K., \textbf{Misra P.}; Exploring the Relationship Between Building Height And Sentinel-1 SAR GRD Backscatter at Pixel and Building Footprint Levels. \emph{Indian Geoscience and Remote Sensing Symposium }, Goa, India, 2024. %2023/07/17
+
+
+    %25
+    \item Chaurasia P., \textbf{Misra P.}; Tropospheric Ozone Estimation Using Machine Learning of Remote Sensing Data-A Case Study of Delhi NCR. \emph{Indian Geoscience and Remote Sensing Symposium }, Goa, India, 2024. %2023/07/17
+
+    %24
+    \item Chavhan R., \textbf{Misra P.}, Morishita Y., Arya A.; Detecting Precursor Onset Of Acceleration Based On Temporal Saliency And Non-parametric Spatial Clustering Of IPTA Displacements. \emph{International Geoscience and Remote Sensing Symposium}, Califronia, USA, 2023. %2023/07/17
+
+    %23
+    \item Kambhampati P., \textbf{Misra P.}, Chavhan R., Arya A ; Low Latency Forest Logging Monitoring Using Differ-modality Learning Approach. \emph{International Geoscience and Remote Sensing Symposium}, Califronia, USA, 2023. %2023/07/17
+
+    %24
+    \item Chavhan R.V., Arya A., \textbf{Misra P.}, Bingham Canyon: Detecting Precursor Onset of Acceleration Using Temporal Saliency and Non-Parametric Spatial Clustering, Japan Geoscience Union Meeting 2023, Chiba, Japan, 2023. %2023/5/26 
+
+    %23
+    \item Koyama T.,  \textbf{Misra P.}, Arya A., Dwianca A., An Exploration of Atmospheric Reanalysis Usage to Assess Internal Erosion Susceptibility, Japan Geoscience Union Meeting 2023, Chiba, Japan, 2023. %2023/5/26 
+
+    %22 
+    \item Yokota Y., Date K., Mei C., Amanda, Hun Y.C., Kambhampati P., \textbf{Misra P.}; Application of Satellite Sensing Data to Ground Deformation Monitoring. \emph{11$^{th}$ International Symposium On Field Monitoring In Geomechanics}, London, UK, 2022. %2022/04/09
+
+    %21
+    \item Arya A., Pamungkas B., Chavan R., \textbf{Misra P.}; Advanced alerting mechanism for slope and ground instability based on spatio-temporal analysis of anomalous land displacement behavior from time-series InSAR. \emph{International Symposium of Remote Sensing}, online, Japan, 2022. %2022/05/18
+
+
+	%20
+	\item \textbf{Misra P.}, Takigawa M., Khatri P., Dhaka S.K., Dimri A.P., Yamaji K., Kajino M., Takeuchi W., Imasu R., Patra P.K., Hayashida S.; COVID-19 lockdown impacts on NOx emission: top-down estimation over North India. \emph{29$^{th}$ Institute of Industrial Science Forum Proceedings}, Tokyo, Japan, 2021. %2021/03/12
+	
+	%19
+	\item \textbf{Misra P.}, Takeuchi W.; How well does KBDI compare with soil moisture for agriculture?: A cal/val study in Thailand. \emph{29$^{th}$ Institute of Industrial Science Forum Proceedings}, Tokyo, Japan, 2021. %2021/03/12
+	
+	%18
+	\item \textbf{Misra P.}, Takigawa M., Khatri P., Dhaka S.K., Dimri A.P., Yamaji K., Kajino M., Takeuchi W., Imasu R., Patra P.K., Hayashida S.;  Detection of significant change in nitrogen oxides concentration and emission during COVID-19 lockdown in North India. \emph{2020 AGU Fall Meeting}, San Francisco, USA, 2020.  %2020/12/7.
+	
+	%17
+	\item Hayashida S., \textbf{Misra P.}, Nitta K., Nguyen T.H., Patra P.K., Takigawa M., Khatri P., Dhaka S.K., Dimri A.P., Yamaji K., Takeuchi W.;  Reduction of air pollutants over North-West India observed from space during the Covid-19 lockdown period. \emph{2020 AGU Fall Meeting}, San Francisco, USA, 2020.  %2020/12/7.
+	
+	%16
+	\item Nguyen T.H., Hayashida S.,  \textbf{Misra P.}, Matsumi Y., Nakayama T., Dhaka S.K., Dimri A.P.;  Detection of Change in the Aerosol distribution over North-West India during the Covid-19 Lockdown period. \emph{2020 AGU Fall Meeting}, San Francisco, USA, 2020.  %2020/12/7.
+
+        %6
+    \item  \textbf{Misra P.}, Takeuchi W.; Assessing Population Sensitivity to Urban Air Pollution Using Google Trends and Remote Sensing Datasets. \href{https://doi.org/10.5194/isprs-archives-XLII-3-W11-93-2020}{\textit{Int. Arch. Photogramm. Remote Sens. Spatial Inf. Sci.}},  XLII-3/W11, 93-100, (2020). 
+	
+	%15
+	\item \textbf{Misra P.}, Takeuchi W., Imasu R.;  Brick Kiln Detection in North India with Sentinel imagery using Deep Learning of Small Datasets. \emph{40$^{th}$ Asian Conference of Remote Sensing}, Daejeon, South Korea, 2019. %2019/10/16.
+	
+	%14
+	\item \textbf{Misra P.}, Takeuchi W.;   Assessing population sensitivity to urban air pollution using Google Trends and remote sensing datasets. \emph{Pecora21/ISRSE38}, Baltimore, Maryland, USA, 2019. %2019/10/7.
+	
+	%13
+	\item Sovisoth E., Thakur V.B., Nagai K., \textbf{Misra P.}, Takeuchi W.;  Estimation of the bridge construction year in Cambodia by the analysis of LANDSAT satellite data. \emph{3$^{rd}$ ACF Symposium}, Sapporo, Japan, 2019. %2019/10/11	
+	
+	%12
+	\item \textbf{Misra P.}, Takeuchi W.; Use of Google Trends for Assessing Sensitivity of Population to Urban Air Pollution. \emph{26$^{th}$ International Symposium on Remote Sensing}, Taipei, Taiwan, 2019. %2019/04/18
+	
+	%11
+	\item Arbain A., Imasu R., \textbf{Misra P.}, Takeuchi W.;  Estimating PM$_{2.5}$ Emission from Brick Kiln Industry over Northern India with Numerical Model and Remote Sensing Observation. \emph{EGU General Assembly}, Vienna, Austria, 2019. %2019/04/11
+    
+    %10
+	\item \textbf{Misra P.}, Takeuchi W.;  Analyzing perception of urban air pollution using Google Trends and satellite datasets. \emph{27$^{th}$ Institute of Industrial Science Forum Proceedings}, Tokyo, Japan, 2019. %2019/03/07
+	
+	%9
+	\item \textbf{Misra P.}, Takeuchi W.; A Novel Technique for Estimating Expansion of Residential, Commercial and Industrial Regions in Indian Megacities. \emph{17$^{th}$ International Symposium on Urban Safety Of Mega Cities In Asia}, Hyderabad, India, 2018. %/12/12.
+	
+	%8
+	\item \textbf{\underline{Best Paper Award Finalist}} \textbf{Misra P.}, Imasu R., Takeuchi W.; Land-use Change Impacts on Urban Air Quality in India using Hierarchical Bayesian Approach. \emph{39$^{th}$ Asian Conference of Remote Sensing}, Kuala Lumpur, Malaysia, 2018.  %/10/16.
+	
+	%7
+	\item Ochi S., \textbf{Misra P.}, Takeuchi W.; Spatiotemporal Distribution Of Hotspot / Wildfire In Southeast Asia Using Remote Sensing Data. \emph{39$^{th}$ Asian Conference of Remote Sensing}, Kuala Lumpur, Malaysia, 2018. %/10/18.
+	
+	%6
+	\item \textbf{\underline{Best Paper Award}} \textbf{Misra P.}, Takeuchi W.; Hierarchical Bayesian approach to estimate land-use change impacts on urban air pollution in India. \emph{26$^{th}$ Institute of Industrial Science Forum Proceedings}, Tokyo, Japan, 2018. 
+	
+	%5
+	\item \textbf{Misra P.}, Takeuchi W.; Digital Surface Model (DSM) datasets for built-height estimation over Indian cities. \emph{24$^{th}$ International Symposium on Remote Sensing}, Nagoya, Japan, 2017.
+	
+	%4
+	\item \textbf{Misra P.}, Takeuchi W.; Comparison of ASTER and AW3D derived Digital Surface Model datasets for built structure height estimation over Yangon city, Myanmar. \emph{25$^{th}$ Institute of Industrial Science Forum Proceedings}, Tokyo, Japan, 2017.
+	
+	%3
+	\item \textbf{Misra P.}, Takeuchi W.; Assessing Impact of Economic Activities on Urban Air Quality in India by Nightlight and Atmospheric Measurement Datasets. \emph{37$^{th}$ Asian Conference of Remote Sensing}, Colombo, Sri Lanka, 2016.
+	
+	%2
+	\item \textbf{Misra P.}, Takeuchi W.; Air Quality Analysis Using Nighttime Light for Indian Urban Regions. \emph{8$^{th}$ IGRSM International Conference and Exhibition on Geospatial \& Remote Sensing }, Kuala Lumpur, Malaysia, 2016.
+	
+	%1
+	\item \textbf{Misra P.}, Takeuchi W.; Analysis Of Air Quality In Indian Cities Using Remote Sensing And Economic Growth Parameters. \emph{36$^{th}$ Asian Conference on Remote Sensing}, Manila, Philippines, 2015.
+
+
+
+% 2023 JpGU Detecting Precursor Onset of Acceleration using Temporal Saliency and Non-Parametric Spatial Clustering, Rishabh Vijay Chavhan, Prakhar Misra, Yu Morishita, & Abhinandan Arya
+
+
+
+% 2023 IGARSS, DETECTING PRECURSOR ONSET OF ACCELERATION BASED ON TEMPORAL SALIENCY AND NON-PARAMETRIC SPATIAL CLUSTERING OF IPTA DISPLACEMENTS, Rishabh Chavhan, Prakhar Misra, Yu Morishita, Abhinandan Arya
+
+%2023 IGARSS, 
+
+%2022 INTERNATIONAL SOCIETY FOR SOIL MECHANICS AND GEOTECHNICAL ENGINEERING , Application of Satellite Sensing Data to Ground Deformation Monitoring, YASUHIRO YOKOTA1, KENSUKE DATE1, CHOO MEI, AMANDA1,2, YEO CHONG HUN2, PRADEEP KAMBHAMPATI3 and PRAKHAR MISRA3
+
+ 
+\end{enumerate}
+
+
+\section{Book chapter}
+\begin{itemize}
+
+%1
+\item Kumar S., \textbf{Misra P.}; Machine Learning of NDVI Time Series Identifies Ghost Villages in Uttarakhand, India. In:  Vadrevu KP, Justice C, Gutman G. (eds) \href{https://www.taylorfrancis.com/chapters/edit/10.1201/9781003396253-8/machine-learning-ndvi-time-series-identifies-ghost-villages-uttarakhand-india-sarvjeet-kumar-prakhar-misra?context=ubx&refId=161e843c-c4e0-464b-a530-6836ddab3a95}{\textit{ \emph{
+Remote Sensing of Land Cover and Land Use Changes in South and Southeast Asia, Volume 1 }}}. Taylor and Francis (2025)
+
+
+%2
+\item Raut A., \textbf{Misra P.}, Kumar N., Avtar R.; Assessment of nitrogen dioxide concentrations in nonattainment cities during COVID-19 lockdown using GIS technique. In:  Behera, M.D., Behera, S.K.Hashimoto, S., Barik, S.K. (eds) \href{https://www.sciencedirect.com/science/article/abs/pii/B9780443140723000046}{\textit{ \emph{Sustainable Development Perspectives in Earth Observation  (pp. 383-398)}}}. Elsevier (2025)
+
+
+%1
+\item Kumar S., \textbf{Misra P.}; Remote Sensing of ‘Ghost Villages’: The Challenge of Rural Migration in the Mountainous State of Uttarakhand, India. In:  Meraj, G., Hashimoto, S., Kumar, P. (eds) \href{https://link.springer.com/chapter/10.1007/978-3-031-65862-4_14}{\textit{ \emph{Navigating Natural Hazards in Mountainous Topographies (pp. 267-279)}}}. Springer, Cham. (2024)
+ 
+\end{itemize}
+
+
+
+
+\section{Reports}
+\begin{itemize}
+	\item \textbf{Misra P.}; Clean Air and Imagined Sustainability: The case of India. \emph{Aakash Newsletter}, Vol. 1(1) 2020.
+	\item \textbf{Misra P.}, Sharma R.; India's GAGAN (GPS-aided GEO augmented navigation) adds a new dimension to navigation. \emph{GIM International}, Vol. 27(2) 2013.
+\end{itemize}
+
+
+
+%----------------------------------------------------------------------------------------
+%	Talks and tutorial
+%----------------------------------------------------------------------------------------
+
+\section{Presentation and seminars}
+\begin{enumerate}
+
+
+
+%16
+\item \textbf{(invited)} Seeing the unseen:  SAR applications in a rapidly changing world. \emph{ Evolving Defence Geospatial Engineering (EDGE Seminar)}, CME Pune, India. (2025/11/03)
+
+%15
+\item \textbf{(invited)} \emph{ Long-Term R&D Strategy for Innovation & Disruption in Geospatial Technology in India}, NIAS Bengaluru, India. (2025/08/28)
+
+%14
+\item \textbf{(invited)} Limitations of orbiting satellite-based fire detection for crop residue burning in Northwest India. \emph{ International workshop on air polluton in the northwestern India and future perspectives}, IIT Delhi, India. (2025/03/13)
+
+
+%13
+\item \textbf{(invited)} Top-down emission inventory using remote sensing – glimpses from the windows of opportunity (COVID19). \emph{ 5th Aakash Project International Scientific Workshop}, Kyoto, Japan. (2024/08/28)
+
+%12
+\item \textbf{(invited)} Impact of COVID-19 lockdown on NOx concentrations and emissions in North India. \emph{ Knowledge Sharing Symposium on Machine Learning and Deep Learning in Geoinformatics, Hokkaido University},  online. (2020/11/30) 
+
+%11
+\item \textbf{(invited)} Remote Sensing for Air Quality Management. \emph{ Remote Sensing Application on Comtemporary Environmental Issues, Pabna University of Science \& Technology, Bangladesh},  online. (2020/11/24) 
+
+%10
+\item \textbf{(invited)} Impact of Urban Growth on Air Quality in Indian Cities. \emph{  FTSP New Normal Webinar, Institut Teknologi Nasional, Bandung},  online. (2020/06/25) 
+
+%9
+\item Public interest in air quality and its impact varies with baseline exposure: Google Trends and Remote Sensing based analysis. \emph{ 22$^{nd}$ CEReS Symposium on Environment Remote Sensing, Chiba University}, Chiba, Japan. (2020/02/20) 
+
+%8
+\item \textbf{(invited)} Remote Sensing for Urban Studies Mapping Land-use for Emission Inventories in Developing Countries.  \emph{ Young Sustainability Symposium, Hokkaido University}, Sapporo, Japan. (2020/02/03)  
+
+%7
+\item \textbf{(invited)} Mapping Drivers of Urban Air-pollution in Indian Cities using Remote Sensing. \emph{ Sakura Science Exchange Program, Shibaura Institute of Technology}, Tokyo, Japan.  (2019/11/20)  
+
+%6
+\item Monitoring Land-use Drivers of Urban Air Pollution and its Response using Remote Sensing and Social Sensing, \emph{Data-based Society Creation Symposium 2019}, Tokyo, Japan. (2019/09/01) 
+ 
+ %5	
+\item Brick kiln detection around New Delhi using Sentinel 2 with Deep Learning: Distribution and Drivers. \emph{NASA LCLUC SARI International Regional Science Meeting}, Johor Bahru, Malaysia. (2019/07/24) 
+
+%5	
+\item Comparison of Remote Sensing derived KBDI with in-site Soil-moisture in Thailand. \emph{JAXA-GISTDA mini workshop on drought monitoring}, Bangkok, Thailand. (2019/05/17)
+
+%4	
+\item Observations from Mapping PM2.5 in Indian Cities using Low-cost sensor. \emph{1st IITK-UTokyo Workshop on PM2.5 Mapping using Low-cost Sensors}, Kanpur, India. (2019/02/06)
+
+%3
+\item Role of satellite for monitoring urban air quality. \emph{1st IITK-UTokyo Workshop on PM2.5 Mapping using Low-cost Sensors}, Kanpur, India. (2019/02/07) 
+
+%2
+\item GEE as educational tool in Civil Engineering. \emph{Google Earth Engine Year-end Meetup in Tokyo}, Tokyo, Japan. (2018/12/26) 
+
+%1
+\item Impact assessment of socio economic development on urban air quality in Indian megacities \emph{NASA LCLUC SARI International Regional Science Meeting}, Chiang Mai,Thailand. (2017/07/17) 
+
+
+
+
+%\cventry{Jul'17}{NASA LCLUC SARI International Regional Science Meeting}{Impact assessment of socio economic development on urban air quality in Indian megacities}{Chiang Mai,Thailand}{}{}
+
+
+%\item Takeuchi W, Misra P; Supporting efficient management of oil palm plantation using RS, UAV, GIS and GNSS in Malaysia. \emph{1$^{st}$ International Conference on Unmanned Aerial Vehicles in Environment}, Sapporo, Japan, 2018. %/08/20.
+
+%\cventry{Jun'17}{International Center for Urban Safety Engineering, The University of Tokyo}{Google Earth Engine for Landsat imagery classification}{Tokyo, Japan}{}{}
+
+\end{enumerate}
+
+
+% ALTERNATE STYLE CHEKC IITK CV
+
+%\section{Presentation and seminars}
+
+%\cvitem{2019}{Mapping Drivers of Urban Air-pollution in Indian Cities using Remote Sensing (invited) \emph{ Sakura Science Exchange Program, Shibaura Institute of Technology}, Tokyo, Japan. (2019/11/20)} 
+%
+%\cvitem{2019} {Monitoring Land-use Drivers of Urban Air Pollution and its Response using Remote Sensing and Social Sensing \emph{Data-based Society Creation Symposium 2019}, Tokyo, Japan. (2019/09/01)} 
+%
+%\cvitem{2019} {Brick kiln detection around New Delhi using Sentinel 2 with Deep Learning: Distribution and Drivers \emph{NASA LCLUC SARI International Regional Science Meeting}, Johor Bahru, Malaysia. (2019/07/24)}
+%
+%\cvitem{2019} {Comparison of Remote Sensing derived KBDI with in-site Soil-moisture in Thailand. \emph{JAXA-GISTDA mini workshop on drought monitoring}, Bangkok, Thailand. (2019/05/17)}
+%
+%\cvitem{2019} {Observations from Mapping PM2.5 in Indian Cities using Low-cost sensor. \emph{1st IITK-UTokyo Workshop on PM2.5 Mapping using Low-cost Sensors}, Kanpur, India. (2019/02/06)}
+%
+%\cvitem{2019} {Role of satellite for monitoring urban air quality. \emph{1st IITK-UTokyo Workshop on PM2.5 Mapping using Low-cost Sensors}, Kanpur, India. (2019/02/07)} 
+%
+%\cvitem{2018} { GEE as educational tool in Civil Engineering. \emph{Google Earth Engine Year-end Meetup in Tokyo}, Tokyo, Japan. (2018/12/26)} 
+%
+%\cvitem{2017} {Impact assessment of socio economic development on urban air quality in Indian megacities \emph{NASA LCLUC SARI International Regional Science Meeting}, Chiang Mai,Thailand. (2017/07/17)} 
+%
+
+
+%----------------------------------------------------------------------------------------
+%	COnference/Workshop
+%----------------------------------------------------------------------------------------
+
+\section{Conference/Workshop/Training lecture organized}
+
+%16
+\cvitem{2026}{\textbf{MDP on AI, ML \& Big Data Analytics} \hspace{5mm} Geospatial AI and Remote Sensing  (9/22-24, 12/22-24)}
+
+%16
+\cvitem{2026}{\textbf{2-Day Workshop on Drone Technology, Applications and Hands-on processing} \hspace{5mm} Emerging role of UAVs in Urban Environment   (5/25-5/26)}
+
+
+%16
+\cvitem{2025}{\textbf{MDP on AI, ML \& Big Data Analytics} \hspace{5mm} Geospatial AI and Remote Sensing  (8/20-22, 11/18-19)}
+
+%15
+\cvitem{2025}{\textbf{FDP on empowering educators with AI tools} \hspace{5mm} Assessment and evaluation using AI Tools  (5/31)}
+
+%14
+\cvitem{2025}{\textbf{Geospatial Survey and GIS Training for Land Revenue Officers} \hspace{5mm} Image Processing and Georeferencing  (2/19)}
+
+%13
+\cvitem{2024}{\textbf{Workshop on UAV For Landslides: Learn Application of UAV in Monitoring Landslides, IIT Roorkee} \hspace{5mm} GNSS, datums, and projections  (5/14)} 
+
+%12
+\cvitem{2024}{\textbf{International Conference on Geomatics in Civil Engineering, IIT Roorkee}  (3/11-3/12)} 
+
+%11
+\cvitem{2021}{\textbf{3rd Global Land Programme Asia Conference 2021, Hokkaido University} \hspace{5mm} Geospatial Data for Terrestrial Ecosystem Monitoring \& Hands-on-Training Session on Extraction of Building Phenotype  (9/17)} 
+
+%10
+\cvitem{2020}{\textbf{(invited)} \textbf{Knowledge Sharing Symposium on Machine Learning and Deep Learning in Geoinformatics, Hokkaido University} \hspace{5mm} Multi-temporal land-cover Classification using Cloud Platform (12/1)} 
+
+%9
+\cvitem{2019}{\textbf{(invited)} \textbf{NASA SARI Remote Sensing Land Use change and Climate Impacts in Coastal Zone  Regional Science Training, Phuket, Thailand} \hspace{5mm} Blue Carbon Mapping and Coastal Zone studies using GEE (12/17)} 
+
+%8
+\cvitem{2019}{\textbf{(invited)} \textbf{5$^{th}$ International Conferences of Indonesian Society for Remote Sensing (ICOIRS), Bandung, Indonesia} \hspace{5mm}  Cloud based satellite image processing: Introduction to GEE (09/17) } 
+
+%7
+\cvitem{2019}{\textbf{\textbf{(invited)} Suranaree University of Technology, Nakhon Ratchaseema, Thailand} \hspace{5mm}  Air quality monitoring and mapping with portable devices (05/15)} 
+
+%6
+\cvitem{2019}{\textbf{4$^{th}$ Open Science Meeting, Global Land Program, Bern, Switzerland} \hspace{5mm}  Hands-on-training session on evaluating three-dimensional urban expansion in mega cities in Asia (04/27)}
+
+%5
+\cvitem{2019}{\textbf{(invited)} \textbf{26$^{th}$ International Symposium on Remote Sensing - ISPRS TC-W/8 Tutorial, Taipei, Taiwan} \hspace{5mm}  Remote Sensing Applications using Google Earth Engine (04/18)} 
+
+%4
+\cvitem{2019}{\textbf{1$^{st}$ IITK-UTokyo Workshop on PM$_{2.5}$ Mapping using Low-cost Sensors, IIT Kanpur, India } \hspace{5mm} Citizen science workshop for mapping geolocated individual exposure to PM 2.5 using low-cost devices. (02/05--02/07)}
+%Utilizing the collected data for development of a collaborative research.}
+
+%3
+\cvitem{2019}{\textbf{(invited)} \textbf{27$^{th}$ IIS Forum, The University of Tokyo, Tokyo, Japan} \hspace{5mm}  Classifying Landsat8 imagery using Google Earth Engine (03/07--03/08) } 
+
+%2
+\cvitem{2018}{\textbf{Indian Institute of Technology-BHU, Varanasi, India} \hspace{5mm}  Classifying Landsat8 imagery using Google Earth Engine and demonstration of portable PM$_{2.5}$ sensors (06/04)}
+
+%1
+\cvitem{2018}{\textbf{(invited) \textbf{26$^{th}$ IIS Forum, The University of Tokyo, Tokyo, Japan} \hspace{5mm}  Google Earth Engine for Landsat imagery classification (03/07--03/08) } } 
+
+
+
+
+
+
+
+
+%----------------------------------------------------------------------------------------
+%	Teaching
+%----------------------------------------------------------------------------------------
+
+\section{Teaching }
+\small{(*team-teaching)}\\%$^+$teaching-assistant )}\\
+
+\small{NPTEL Course}\\
+\cventry{CE12}{Drone Surveying (co-developed) $^*$}{}{2026, 2027}{}{}{}
+
+\small{Courses at IIT Roorkee}\\
+\cventry{CEN102}{Geospatial Engineering-I}{}{2024, 2025, 2026}{}{}
+\cventry{CEN201}{Geospatial Engineering-II}{}{2024, 2025, 2026}{}{}
+\cventry{CEN514}{Geodesy and GNSS $^*$}{}{2023}{}{}{}
+\cventry{CEL611}{Analytical and Digital Photogrammetry$^*$}{}{2025}{}{}{}
+
+\small{Courses at other institutes}\\
+\cventry{2021/09}{Environmental Science for Atmosphere and Hydrosphere$^*$}{Nara Women's University, Japan}{}{}{}
+\cventry{RS 3713-089}{Remote sensing (3713-089)$^*$}{The University of Tokyo, Tokyo, Japan}{2018, 2019}{}{}
+\cventry{2019/01}{Satellite Image Processing for Remote Sensing Applications$^*$}
+{Short course at Seoul National University, South Korea}{}{}{}
+%\cventry{2013/01}{Precision Remote Sensing (CE676)$^+$ }{IIT Kanpur,India}{}{}{} %jan to Apr
+%\cventry{2012/08}{Environmental Quality and Pollution (CE361)$^+$ }{IIT Kanpur, India}{}{}{} % Aug to Nov
+
+%----------------------------------------------------------------------------------------
+%	MTech Thesis
+%----------------------------------------------------------------------------------------
+
+\section{Current scholars being mentored}
+%\cvitem{Post-doc}{1 (MJS funded)}
+\cvitem{PhD}{3 (MHRD), 1 (part-time)}
+\cvitem{MTech}{2}
+
+
+
+\section{MTech thesis guided (5)}
+
+\cvitem{Thakur Kapil}{An End-to-End Approach to Reconstructing 3D Model using Novel View Synthesis* (2025)}
+\cvitem{Bisht Mansi}{Analysis of Sight Distances at Uncontrolled Intersections using GIS and LiDAR* (2025)}
+\cvitem{Anwar Sayeed}{A Spatial Correlation Network Approach to Analyze the Impact of Crop Residue Burning on Urban Air Quality Using CUPI-G Sensor Network in North-west India (2025)}
+\cvitem{Mehta Avinash}{Brick Kiln Detection and Classification Using Geospatial Datasets: A Deep Learning Approach for Environmental Monitoring  (2025)}
+\cvitem{Kumar Sarvjeet}{Identification of Ghost Villages in Uttarakhand using Machine Learning of NDVI Time Series (2024)}
+
+
+
+%----------------------------------------------------------------------------------------
+%	AWARDS SECTION
+%----------------------------------------------------------------------------------------
+
+\section{Fellowship, Grants and Awards}
+\cvitem{2026}{National Geospatial Emerging Faculty Fellow Award, National Geospatial Awards}
+\cvitem{2026}{LOTUS Fellowship, Japan Science and Technology Agency (JST)}
+\cvitem{2025}{LOTUS Fellowship (twice), Japan Science and Technology Agency (JST)}
+\cvitem{2022}{RSSJ Paper Encouragement Award, Remote Sensing Society of Japan}
+\cvitem{2022}{2\textsuperscript{nd} prize, NEDO Supply Chain Challenge, USD 40,000}
+\cvitem{2021}{Most Valuable Person award (twice), Synspective, Inc.}
+%\cvitem{2020}{ Asia Pacific Grant for Young Researcher, USD 20000 (Undergoing final review)}
+\cvitem{2019}{International Travel Grant, Tateishi Science and Technology Foundation, USD 4000}
+\cvitem{2019}{International research meeting dispatch grant (IIS), USD 3500; (declined)}
+\cvitem{2018}{Best Student Award, IIS Forum, University of Tokyo} \cvitem{2015}{MEXT Scholarship, Japanese Government; tuition and stipend }
+\cvitem{2014}{`Star Performer', `Best Team of Year' at EXL Inductis}
+%\cvitem{2013}{Ranked 2\textsuperscript{nd} in Department of Civil Engineering post-graduate class}
+\cvitem{2010}{Awarded 1\textsuperscript{st}, 3\textsuperscript{rd} prize for Birla White Cement National Innovative Design Competition  }
+%\cvitem{2008}{Secured All India Rank 2,282 out of  350,000 candidates (99.4\%ile) in national entrance examination for IIT}
+\cvitem{2009}{Incentive Scheme for Meritorious Children by the State Bank of India; stipend} 
+%\cvitem{2007}{Final round participant for National Cyber Olympiad}
+\cvitem{2006}{National Talent Search (NTSE) Scholarship by Government of India; stipend}
+
+
+
+
+%----------------------------------------------------------------------------------------
+%	Participation
+%----------------------------------------------------------------------------------------
+
+\section{Participation in Seminar/Workshop/Conference}
+\begin{enumerate}
+
+%1
+\item Geosmart Conference, Hyderabad, India (16-17 October, 2023)
+
+%2
+\item 8th India International Conference on Air Quality Management, Bengaluru, India (4-8 December, 2023)
+
+
+\end{enumerate}
+
+
+
+%----------------------------------------------------------------------------------------
+%	Visits to outside Institutes
+%----------------------------------------------------------------------------------------
+
+\section{Visits to outside Institutes}
+\begin{enumerate}
+
+%2
+\item The University of Tokyo, Tokyo Japan (15 June-14 July, 2026)
+\item Nara Women's University, Nara, Japan (1 July, 2026)
+\item Research Institute of Humanity and Nature, Kyoto, Japan (2 July, 2026)
+\item National Institute of Information and Communications Technology , Tokyo, Japan (10 July, 2026)
+
+
+%1
+\item Research Institute of Humanity and Nature, Kyoto, Japan (26-31 August, 2024)
+
+
+
+\end{enumerate}
+
+
+%----------------------------------------------------------------------------------------
+%	COMPUTER SKILLS SECTION
+%----------------------------------------------------------------------------------------
+%\section{Technical skills}
+%\cvitem{Programming}{ Python, R, JavaScript, C, SQL, VBA, SAS}
+%\cvitem{Tools}{Google Earth Engine, QGIS, SNAP, ArcGIS, ENVI, TerraScan,  GDAL}
+
+%----------------------------------------------------------------------------------------
+%	LANGUAGES SECTION
+%----------------------------------------------------------------------------------------
+
+%\section{Languages}
+
+%\cvitemwithcomment{Hindi}{Mothertongue}{}
+%\cvitemwithcomment{English}{Fluent}{TOEFL IBT - 117/120}
+%\cvitemwithcomment{Japanese}{Basic}{Basic conversations }
+
+%----------------------------------------------------------------------------------------
+%	Administrative service
+%----------------------------------------------------------------------------------------
+
+\section{Services at IIT Roorkee}
+\cvitem{2026-28}{CED DAPC member Secretary, CED TT Committee member,  CED UG Faculty Advisor, OC MTech}
+\cvitem{2024-26}{CED DFC Secretary, CED TT Committee member,  CED UG Faculty Advisor, CED DFSC member}
+\cvitem{2023-24}{CED DAPC member, CED PhD Faculty advisor }
+
+
+%----------------------------------------------------------------------------------------
+%	Professional service
+%----------------------------------------------------------------------------------------
+
+\section{Professional service}
+%\cvitem{Guest Editor}{MDPI Remote Sensing }
+\cvitem{Reviewer}{T\&F International Journal of Remote Sensing, IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, Elsevier Resources Conservation and Recycling; Nature Elsevier Scientific Reports, Springer Sustainability Science, MDPI Remote Sensing; MDPI Atmosphere;   }
+\cvitem{Member}{IEEE Geoscience and Remote Sensing Society (GRSS), American Geophysical Union (AGU), Integrated Land Ecosystem-Atmosphere Processes Study Early Career Scientist Network (iLeaps), Global Land Program (GLP) }
+
+%----------------------------------------------------------------------------------------
+%	Community service
+%----------------------------------------------------------------------------------------
+
+\section{Social service}
+\cvitem{2016-'17}{Vice-president, University of Tokyo Indian Students' Association}
+\cvitem{2016/07}{Global Health Entrepreneurship Program for improving health in Onagawa, Miyagi }
+\cvitem{2015/05}{Student volunteer, Empowerment Program Ibaraki High School, Mito City}
+% to foster understanding globalization, positive thinking and polishing communication.}
+\cvitem{2014--'15}{SPOC, NGO for underprivileged Udayan Care, Gurgaon, India } 
+\cvitem{2009-'10}{Student guide, Institute Counselling Service, IIT Kanpur}
+
+%----------------------------------------------------------------------------------------
+%	Reference
+%----------------------------------------------------------------------------------------
+
+
+\begin{comment}
+\section{References}
+
+\begin{tabular}{lr}
+	% Referee 1
+	\begin{minipage}[t]{4in}
+		Prof.\ Sachiko HAYASHIDA \\
+		%(PhD. Advisor)\\
+		Nara Women's University, Nara\\
+		Research Institute of Humanity and Nature, Kyoto\\
+		President, Remote Sensing Society of Japan\\
+		(shayashida@cc.nara-wu.ac.jp)\\
+	\end{minipage}
+	&
+	% Referee 2
+	\begin{minipage}[t]{3in}
+	Prof.\ Wataru TAKEUCHI \\
+	%(PhD. Advisor)\\
+	Department of Civil Engineering\\
+	The University of Tokyo\\
+	Tokyo,	Japan\\
+	(wataru@iis.u-tokyo.ac.jp)\\
+	\end{minipage}
+\end{tabular}
+
+
+\begin{tabular}{lr}
+	\begin{minipage}[t]{4in}
+		Prof.\ Ryoichi IMASU \\
+		%(PhD. Committee member)\\
+		Atmosphere and Ocean Research Institute\\
+		The University of Tokyo\\
+		Chiba,	Japan\\
+		(imasu@aori.u-tokyo.ac.jp)\\
+		
+	\end{minipage}
+	
+
+	
+	&
+	
+
+	% Referee 2
+	\begin{minipage}[t]{3in}
+	Prof.\ Onkar DIKSHIT \\
+	%(PhD. Committee member)\\
+	Department of Civil Engineering\\
+	Indian Institute of Technology Kanpur\\
+	Kanpur,	India\\
+	(onkar@iitk.ac.in)\\
+	\end{minipage}
+
+	
+	
+\end{tabular}
+
+
+\begin{tabular}{lr}
+	\begin{minipage}[t]{4in}
+		Prof.\ Bharat LOHANI \\
+		%(PhD. Committee member)\\
+	    Department of Civil Engineering\\
+	    Indian Institute of Technology Kanpur\\
+	    Kanpur,	India\\
+	    (blohani@iitk.ac.in)\\
+		
+	\end{minipage}
+	
+
+	
+	&
+	
+
+	% Referee 2
+	\begin{minipage}[t]{3in}
+	Prof.\ Prabir Patra  \\
+	%(PhD. Committee member)\\
+	Principal Scientist, Dy. Group Leader \\
+	Japan Agency for Marine-Earth Science and Technology (JAMSTEC)\\
+	Yokohama,	Japan\\
+	(prabir@jamstec.go.jp)\\
+	\end{minipage}
+
+	
+	
+\end{tabular}
+
+\end{comment}
+
+%----------------------------------------------------------------------------------------
+%	PORs
+%----------------------------------------------------------------------------------------
+
+%\section{Other activities}
+%\cventry{Oct'16--present}{Radio Announcer}{NHK Broadcasting Service}{Tokyo}{}{Translating and announcing news and variety shows in Hindi. }
+%\cvitem{2016-'17}{Vice-president, University of Tokyo Indian Students' Association}
+
+%\cvitem{} {Freshman Student Guide, Counseling Service, IIT Kanpur}
+  		  			    
+%-----------------------------------------------------------------------------------
+
+%----------------------------------------------------------------------------------------
+
+\end{document}

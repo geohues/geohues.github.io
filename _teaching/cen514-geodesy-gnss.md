@@ -6,12 +6,12 @@ permalink: /teaching/cen514-geodesy-gnss
 venue: "Indian Institute of Technology Roorkee"
 code: "CEN 514"
 institution: "IIT Roorkee"
-status: current
-semester: "2023-24 Spring"
+status: past
+semester: "2023-24 Autumn"
 level: "Graduate"
 role: "Instructor"
 team_teaching: true
-date: 2024-01-01
+date: 2023-08-01
 location: "Roorkee, India"
 ---
 

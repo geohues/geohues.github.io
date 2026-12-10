@@ -22,9 +22,8 @@ author_profile: true
         <td width="26%"><img src="{{ member.image | relative_url }}" width="180" height="180" class="papericon" alt="{{ member.name }}"></td>
         <td width="74%" class="papertext">
           <p><strong>{{ member.name }}</strong></p>
-          <p>{{ member.bio }}</p>
-          <p>{{ member.interests }}</p>
-          <p>Email: {{ member.email }}</p>
+          <p>About me: {{ member.bio }} </p>
+          <p>Background: {{ member.background }} &nbsp; | &nbsp;  Email: {{ member.email }} </p>
         </td>
       </tr>
     {% endfor %}

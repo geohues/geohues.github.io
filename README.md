@@ -37,3 +37,16 @@ Use these directories for common updates:
 - Teaching and projects: `_teaching/` and `_portfolio/`
 
 Before submitting a change, preview it locally and verify links, images, and front matter. The generated `_site/` directory should not be committed.
+
+## Updating publications
+
+Maintain peer-reviewed publications in `files/CV/CV_Prakhar_v1.tex`, inside the `Publications (peer-reviewed)` section.
+
+Regenerate the website publication data with:
+
+```powershell
+& '.venv/Scripts/python.exe' markdown_generator/parse_latex_publications.py
+bundle exec jekyll serve --config _config.yml,_config.dev.yml
+```
+
+The parser writes `_data/publications.json`. GitHub Actions runs the parser automatically before Jekyll builds.

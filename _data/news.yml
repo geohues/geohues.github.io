@@ -1,3 +1,121 @@
+- date: 2026-12-01
+  title: Congratulations to Dr Prakhar Misra
+  summary: >-
+    Congratulations to Dr Prakhar Misra for achieving the National Geospatial Emerging Faculty Fellow Award at National Geospatial Awards, 2026 at IIT Bombay
+  images:
+    - /images/news/2026/1201.jpg
+
+- date: 2026-11-27
+  title: Talk at CME, Pune
+  summary: >-
+    Dr Prakhar Misra gave a talk on "Concepts, Capabilities and Future Direction of Geospatial Digital Twins' at the EDGE2.0 Seminar at CME, Pune.
+  images:
+    - /images/news/2026/1127-4.jpg
+    - /images/news/2026/1127-5.jpg
+    
+    
+
+- date: 2026-11-27
+  title: Participation at ICNZCBE 2026, SPA Delhi
+  summary: >-
+    Bhanu and Vairagya presented their research at International Conference on Net Zero Carbon Built Environment (ICNZCBE 2026).
+  
+  images:
+    - /images/news/2026/1127-8.jfif
+    - /images/news/2026/1127-7.jfif
+    
+
+
+
+
+- date: 2026-11-26
+  title: Congratulations to Pallavi at 5th OHOW Symposium, Vietnam!
+  summary: >-
+    Congratulations to PALLAVI CHAURASIA for achieving the Best Presentation award
+    at the 5th OHOW conference in Hanoi, Vietnam!
+  images:
+    - /images/news/2026/1127-1.jpg
+    - /images/news/2026/1127-2.jpg
+    - /images/news/2026/1127-3.jpg
+
+
+- date: 2026-10-16
+  title: >-
+    Participation at 47th Asian Conference on Remote Sensing (ACRS) 2026, Delhi
+  summary: >-
+    Research presentations were made by Prakriti, Laksh and Rudraksh at the ACRS 2026.
+  images:
+    - /images/news/2026/1016-1.jfif
+    - /images/news/2026/1016-2.jfif
+    - /images/news/2026/1016-3.jfif
+    - /images/news/2026/1016-4.jfif
+
+
+- date: 2026-06-16
+  title: >-
+    Successful completion of NPTEL Drone Surveying course
+  summary: >-
+    We have successfully completed the first batch of NPTEL Drone Surveying course
+    this year. It required a mammoth effort in presentations, recording, editing,
+    transcriptions, revisions, assignments, examinations, and student queries.
+    Around 3900+ participants enrolled. Thanks to KAPIL THAKUR, who worked diligently
+    on course-related tasks. I look forward to involving more students in future
+    workshops and courses related to cutting-edge topics.
+  images:
+    - /images/news/2026/0616.jpg
+
+
+- date: 2026-04-30
+  title: Congrats to Laksh!
+  summary: >-
+    Please join me in congratulating LAKSH ALAWADHI (24113076), who won the Best
+    Poster Award at the recent Vision 2047 Conference held at IITR. This relates
+    to his internship project on multimodal optical-SAR fusion-based segmentation.
+  images:
+    - /images/news/2026/0430.jpg
+
+
+- date: 2025-12-19
+  title: Congratulations to Pallavi and Prakriti at IICAQM, IIT Delhi!
+  summary: >-
+    Please join us in congratulating Pallavi and Prakriti for securing 1st and 2nd in the technical session at IICAQM, IIT Delhi! https://iicaqm.in/
+  images:
+    - /images/news/2025/1210-0.jpg
+    - /images/news/2025/1210-1.jpg
+    - /images/news/2025/1210-2.jpg
+
+
+- date: 2025-09-01
+  title: Another book chapter from Sarvjeet's master thesis!
+  summary: >-
+    Kumar, S., & Misra, P. (2025). Machine Learning of NDVI Time Series Identifies
+    Ghost Villages in Uttarakhand, India. In Remote Sensing of Land Cover and Land Use
+    Changes in South and Southeast Asia, Volume 1 (pp. 181-195). CRC Press.
+  images:
+    - /images/news/2025/0901.jpg
+
+
+- date: 2024-08-16
+  title: Prof Matsumi's visit
+  summary: >-
+    Thank you everyone for your help yesterday with maintainance of the CUPI-G sensor. Prof Matsumi really appreciated the student's support and enthusiasm towards learning more about this field. 
+  images:
+    - /images/news/2024/0920-1.jpg
+    - /images/news/2024/0920-2.jpg
+    - /images/news/2024/0920-3.jpg
+
+
+
+
+
+- date: 2024-08-16
+  title: Book chapter from Sarvjeet's master thesis
+  summary: >-
+    Kumar, S., & Misra, P. (2024). Remote Sensing of Ghost Villages: The Challenge of Rural Migration in the Mountainous State of Uttarakhand, India. Navigating natural hazards in mountainous topographies- exploring the challenges and opportunities of living, 267-279.
+  images:
+    - /images/news/2024/0816.jpg
+
+
 - date: 2024-05-22
   title: Lab party and new interns
   summary: >-
@@ -6,6 +124,7 @@
   images:
     - /images/news/2024/240522-1.jpg
   image_alt: Lab party and new students
+
 
 - date: 2024-05-17
   title: Visit by Dr Taveen Kapoor
@@ -17,6 +136,7 @@
     - /images/news/2024/240517-2.jpg
   image_alt: Visit by Dr Taveen Kapoor
 
+
 - date: 2024-05-14
   title: UAV for landslide workshop
   summary: >-
@@ -26,6 +146,7 @@
     - /images/news/2024/240514-1.jpg
     - /images/news/2024/240514-3.jpg
   image_alt: UAV for landslide workshop
+
 
 - date: 2024-03-11
   title: International Conference on Geomatics in Civil Engineering 2024
@@ -41,6 +162,7 @@
   image_alt: Conference photos
   link: https://icgce-2024.iitr.ac.in/
 
+
 - date: 2024-03-06
   title: Geospatial engineering laboratory exercises
   summary: Students worked intensively with the total station in laboratory exercises.
@@ -48,12 +170,14 @@
     - /images/news/2024/240306-1.jpg
   image_alt: Geospatial laboratory
 
+
 - date: 2024-02-01
   title: Introduction seminar and New Year dinner
   summary: We enjoyed an introduction seminar and a New Year dinner party together.
   images:
     - /images/news/2024/PXL_20240201.jpg
   image_alt: Dinner party
+
 
 - date: 2024-01-01
   title: Two global patents awarded
@@ -66,10 +190,24 @@
     - label: PCTJP2022026508
       url: https://patents.google.com/patent/WO2024004216A1/ja?oq=PCTJP2022026508
 
+
 - date: 2023-09-18
   title: Welcome and interactions with new and senior students
-  summary: Welcome and interactions with new and senior students at the Geospatial Engineering Group.
+  summary: >-
+    Welcome and interactions with new and senior students at the
+    Geospatial Engineering Group.
   images:
     - /images/news/2023/PXL-20230918-01.jpg
     - /images/news/2023/PXL-20230918-02.jpg
   image_alt: Welcome and student interactions
+
+
+  
+- date: 2023-07-10
+  title: Today, I have joined the Geospatial Engineering Group at IIT Roorkee
+  summary: >-
+    Today, I have joined the Geospatial Engineering Group at IIT Roorkee as Assistant Professor. Looking forward to working with students and colleagues on exciting research in geospatial technologies and human-environment systems.
+  images:
+    - /images/news/2023/0710.jpg
+
+

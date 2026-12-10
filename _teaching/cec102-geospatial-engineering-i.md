@@ -6,12 +6,12 @@ permalink: /teaching/cec102-geospatial-engineering-i
 venue: "Indian Institute of Technology Roorkee"
 code: "CEC102"
 institution: "IIT Roorkee"
-status: current
-semester: "2023-24 Autumn"
+status: past
+semester: "(2025-26 Spring, 2024-25 Spring) "
 level: "Undergraduate"
 role: "Instructor"
 team_teaching: false
-date: 2023-08-01
+date: 2026-01-15
 location: "Roorkee, India"
 ---
 
