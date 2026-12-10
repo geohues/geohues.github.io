@@ -5,16 +5,36 @@ permalink: /teaching/
 author_profile: true
 ---
 
+## Current courses
 
-## List of Courses IITR
-* 2023-24 Autumn: CEC102, Geospatial Engineering I
-* 2023-24 Spring: CEN 514, Geodesy and GNSS $*$
+<table width="100%">
+  <tbody>
+    {% assign current_courses = site.teaching | where: "status", "current" | sort: "date" | reverse %}
+    {% for course in current_courses %}
+      <tr>
+        <td width="75%" class="papertext">
+          <p><strong>{{ course.code }} - {{ course.title }}</strong></p>
+          <p>{{ course.semester }} | {{ course.level }} | {{ course.venue }}{% if course.team_teaching %} | Team-taught{% endif %}</p>
+        </td>
+        <td width="25%" align="right"><a href="{{ course.url | relative_url }}">Course details</a></td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
 
-## List of Courses !=IITR
-* 2021 (Sept-Nov): Environmental Science for Atmosphere and Hydrosphere, Nara Women's University, Japan $*$
-* 2019 (Oct-Jan): 3713-089, Introduction to Remote Sensing, The University of Tokyo, Japan $*$
-* 2019 (Jan): 3713-089, Satellite Image Processing for Remote Sensing Applications, Seoul National University, South Korea $*$
-* 2018 (Oct-Jan): 3713-089, Introduction to Remote Sensing, The University of Tokyo, Japan $*$
+## Previous courses
 
-
-$*$ team-teaching 
+<table width="100%">
+  <tbody>
+    {% assign previous_courses = site.teaching | where: "status", "past" | sort: "date" | reverse %}
+    {% for course in previous_courses %}
+      <tr>
+        <td width="75%" class="papertext">
+          <p><strong>{{ course.code }} - {{ course.title }}</strong></p>
+          <p>{{ course.semester }} | {{ course.level }} | {{ course.venue }}{% if course.team_teaching %} | Team-taught{% endif %}</p>
+        </td>
+        <td width="25%" align="right"><a href="{{ course.url | relative_url }}">Course details</a></td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>

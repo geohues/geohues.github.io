@@ -1,126 +1,114 @@
 ---
 permalink: /members/
-title : "Members"
+title: "Members"
 author_profile: true
-redirect_from: 
 ---
 
-## Faculty/staff 
+<style>
+  .members-table,
+  .members-table tr,
+  .members-table th,
+  .members-table td {
+    border: 0 !important;
+  }
+</style>
 
- <!-- Faculty/staff  -->
- <p class="textsectionheader2"> </p>
- <table width="100%">
-   <tbody>
+## Lab PI
+
+<table class="members-table" width="100%">
+  <tbody>
+    {% for member in site.data.members.PI %}
       <tr>
-         <td width="26%"><img src="../images/members/profile-HeadshotLarge.png" width="180" height="180" class="papericon"></td>
-         <td width="74%" class="papertext">
-            <p><strong>Prakhar Misra</strong></p>
-            <p> I am currently Assistant Professor in the Geomatics Group, Department of Civil Engineering at Indian Institute of Technology, Roorkee and lead the GeoHUES lab. My research interests lie in studying the urban environmental (such as anthropogenic emissions) issues emanating from socio-economic growth in developing countries by using satellite retrieved air pollution, and land-use datasets, GIS and other sensors. My goal is end-to-end remote sensing evidence and scenario based policy framework for mitigating eco-health impact.</p>
-            <p>I am a big supporter for walkable cities, and enthusiastic about photography and long-distance cycling. My hometown is Lucknow, Uttar Pradesh</p>
-            <p>Email: prakhar.misra[at]ce.iitr.ac.in </p>
-         </td>
+        <td width="26%"><img src="{{ member.image | relative_url }}" width="180" height="180" class="papericon" alt="{{ member.name }}"></td>
+        <td width="74%" class="papertext">
+          <p><strong>{{ member.name }}</strong></p>
+          <p>{{ member.bio }}</p>
+          <p>{{ member.interests }}</p>
+          <p>Email: {{ member.email }}</p>
+        </td>
       </tr>
-   </tbody>
- </table> 
+    {% endfor %}
+  </tbody>
+</table>
 <br>
 
 
-## Current PhD students
- <!-- PhD Student  -->
-   <p class="textsectionheader2"> </p>
-   <table width="100%">
-   <tbody>
+## Current students
+### Doctoral 
+<table class="members-table" width="100%">
+  <tbody>
+    {% assign doctoral_members = site.data.members["Current members"]["Doctoral students"] %}
+    {% for member in doctoral_members %}
       <tr>
-         <td width="26%"><img src="../images/members/D-Pallavi.jpeg" width="180" height="180" class="papericon"></td>
-         <td width="74%" class="papertext">
-            <p><strong>Pallavi Chaurasia (2023~)</strong></p>
-            <p>Research Theme: Urban heat island and Urban air quality interactions</p>
-            <p>Email: pallavi_c[at]ce.iitr.ac.in </p>
-            <p>Background:  M.Tech. (Geomatics),  NIT Warangal </p>
-            <p>Hobbies: Travel, Dance, Reading Books </p>
-         </td>
+        <td width="26%"><img src="{{ member.image | relative_url }}" width="100" height="100" class="papericon" alt="{{ member.name }}"></td>
+        <td width="74%" class="papertext">
+          <p><strong>{{ member.name }} ({{ member.period }})</strong></p>
+          <p>Research Theme: {{ member.theme }} &nbsp; | &nbsp; Background: {{ member.background }} &nbsp; | &nbsp; Email: {{ member.email }}</p>
+          <!-- {% if member.hobbies %}<p>Hobbies: {{ member.hobbies }}</p>{% endif %} -->
+        </td>
       </tr>
-      <tr>
-         <td width="26%"><img src="../images/members/D-Kunal.jpg" width="180" height="180" class="papericon"></td>
-         <td width="74%" class="papertext">
-            <p><strong>Kunal Bansal (2023~)</strong></p>
-            <p>Research Theme: 3 dimensional urbanization and decarcbonization</p>
-            <p>Email: kunal_b[at]ce.iitr.ac.in </p>
-            <p>Background: M.Tech. (Geomatics) , IIT Roorkee </p>
-            <p>Hobbies: Swimming, Singing, Biography movies  </p>
-         </td>
-      </tr>
-      <tr>
-         <td width="26%"><img src="../images/members/D-Ravikant.jpg" width="180" height="180" class="papericon"></td>
-         <td width="74%" class="papertext">
-            <p><strong>Ravi Kant (2024~)</strong></p>
-            <p>Research Theme: TBA</p>
-            <p>Email: ravi_k[at]ce.iitr.ac.in </p>
-            <p>Background: M. Tech. (Remote Sensing and GIS), IIRS Dehradun </p>
-            <p>Hobbies: Table Tennis, Chess and Photography</p>
-         </td>
-      </tr>
-   </tbody>
- </table> 
+    {% endfor %}
+  </tbody>
+</table>
 <br>
 
-
-## Current Masters students
- <!-- Master Student  -->
-   <p class="textsectionheader2"> </p>
-   <table width="100%">
-   <tbody>
+### Masters 
+<table class="members-table" width="100%">
+  <tbody>
+    {% assign doctoral_members = site.data.members["Current members"]["Masters students"] %}
+    {% for member in doctoral_members %}
       <tr>
-         <td width="26%"><img src="../images/members/M-Sarvjeet.jpg" width="180" height="180" class="papericon"></td>
-         <td width="74%" class="papertext">
-            <p><strong>Sarvjeet Kumar (2022~)</strong></p>
-            <p>Research Theme: Farm abandonment in Himalayan cities villages</p>
-            <p>Email: sarvjeet_k[at]ce.iitr.ac.in </p>
-            <p>Background: B.Tech. (Civil Enginnering), NSUT west campus </p>
-            <p>Hobbies: Swimming, Travelling </p>
-         </td>
+        <td width="26%"><img src="{{ member.image | relative_url }}" width="100" height="100" class="papericon" alt="{{ member.name }}"></td>
+        <td width="74%" class="papertext">
+          <p><strong>{{ member.name }} ({{ member.period }})</strong></p>
+          <p>Research Theme: {{ member.theme }} &nbsp; | &nbsp; Background: {{ member.background }} &nbsp; | &nbsp; Email: {{ member.email }}</p>
+          <!-- {% if member.hobbies %}<p>Hobbies: {{ member.hobbies }}</p>{% endif %} -->
+        </td>
       </tr>
-      <tr>
-         <td width="26%"><img src="../images/members/M-Sayeed.jpg" width="180" height="180" class="papericon"></td>
-         <td width="74%" class="papertext">
-            <p><strong>Sayeed Anwar (2023~)</strong></p>
-            <p>Research Theme: Air pollution</p>
-            <p>Email: sayeed_a[at]ce.iitr.ac.in </p>
-            <p>Background: Bachelor of Planning, SPA Bhopal </p>
-            <p>Hobbies: Swimming, Table Tennis, Badminton, Photography </p>
-         </td>
-      </tr>
-      <tr>
-         <td width="26%"><img src="../images/members/M-Avinash.jpg" width="180" height="180" class="papericon"></td>
-         <td width="74%" class="papertext">
-            <p><strong>Avinash Mehta (2023~)</strong></p>
-            <p>Research Theme: Brick Kiln</p>
-            <p>Email: avinash_m[at]ce.iitr.ac.in </p>
-            <p>Background: B.Tech. (Civil Engineerig), RSR RCET Bhilai </p>
-            <p>Hobbies:  Martial Arts, Travelling, Sci-fi movies </p>
-         </td>
-      </tr>
-   </tbody>
- </table> 
+    {% endfor %}
+  </tbody>
+</table>
 <br>
 
+## Lab alumni
+### Masters
 
-## Internship student
- <!-- Intenship Student  -->
- <p class="textsectionheader2"> </p>
- <table width="100%">
-   <tbody>
+<table class="members-table" width="100%">
+  <tbody>
+    {% assign alumni_masters = site.data.members["Lab alumni"]["Masters"] %}
+    {% for member in alumni_masters %}
       <tr>
-         <td width="26%"><img src="../images/members/I-Aravind.jpg" width="180" height="180" class="papericon"></td>
-         <td width="74%" class="papertext">
-            <p><strong>Aravind S (2024/3~2024/5)</strong></p>
-            <p>Research Theme: Air quality in urbanizing regions </p>
-            <p>Email: aravindmario[at]gmail[dot]com </p>
-            <p>Background: MSc Geogrpahy II year student at Central University of Punjab </p>
-         </td>
+        <td width="26%"><img src="{{ member.image | relative_url }}" width="60" height="60" class="papericon" alt="{{ member.name }}"></td>
+        <td width="74%" class="papertext">
+          <p><strong>{{ member.name }} ({{ member.period }})</strong></p>
+          <p>Research: {{ member.theme }}</p>
+          <!-- <p>Email: {{ member.email }}</p>
+          //<p>Background: {{ member.background }}</p>
+          {% if member.hobbies %}<p>Hobbies: {{ member.hobbies }}</p>{% endif %} -->
+        </td>
       </tr>
-   </tbody>
- </table> 
+    {% endfor %}
+  </tbody>
+</table>
+<br>
+
+### Interns
+<table class="members-table" width="100%">
+  <tbody>
+    {% assign past_interns = site.data.members["Lab alumni"]["past interns"] %}
+    {% for member in past_interns %}
+      <tr>
+        <td width="26%"><img src="{{ member.image | relative_url }}" width="60" height="60" class="papericon" alt="{{ member.name }}"></td>
+        <td width="74%" class="papertext">
+          <p><strong>{{ member.name }} ({{ member.period }})</strong></p>
+          <p>Research Theme: {{ member.theme }}</p>
+          <!--<p>Email: {{ member.email }}</p>
+          <p>Background: {{ member.background }}</p> -->
+        </td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
 <br>
 
 

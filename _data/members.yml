@@ -1,0 +1,112 @@
+PI:
+  - name: Prakhar Misra
+    image: /images/members/profile-HeadshotLarge2.jpeg
+    bio: >-
+      Lead of the GeoHUES lab and Assistant Professor in the Geomatics Group,
+      Department of Civil Engineering at IIT Roorkee. His research uses satellite
+      remote sensing, land-use datasets, GIS, and environmental sensors to study
+      urban environmental impacts and develop evidence-based policy frameworks.
+    interests: >-
+      Walkable cities, photography, and cycling.
+    email: prakhar.misra[at]ce.iitr.ac.in
+
+Current members:
+  Doctoral students:
+    - name: Pallavi Chaurasia
+      period: "2023~"
+      image: /images/members/D-Pallavi.jpeg
+      theme: Urban heat island and urban air-quality interactions
+      email: pallavi_c[at]ce.iitr.ac.in
+      background: M.Tech. (Geomatics), NIT Warangal
+      hobbies: Travel, Dance, Reading Books
+
+    - name: Kunal Bansal 
+      period: "2023 (part-time since CY 2027) ~" 
+      image: /images/members/D-Kunal.jpg
+      theme: Three-dimensional urbanization and urban heating
+      email: kunal_b[at]ce.iitr.ac.in
+      background: M.Tech. (Geomatics), IIT Roorkee
+      hobbies: Swimming, Singing, Biography movies
+
+    - name: Prakriti
+      period: "2024~"
+      image: /images/members/D-Prakriti.jpg
+      theme: Radiative impact of aerosol on urban heating 
+      email: kunal_b[at]ce.iitr.ac.in
+      background: M.Tech. (Remote Sensing and GIS), IIRS Dehradun
+      hobbies: Swimming, Singing, Biography movies
+
+    - name: Kapil Thakur 
+      period: "2025~"
+      image: /images/members/D-Kapil.jpg
+      theme: Forest biomass using LiDAR and SAR
+      email: kapil_t1[at]ce.iitr.ac.in
+      background: M.Tech. (Geomatics), IIT Roorkee
+      hobbies: Table Tennis, Chess and Photography
+
+  Masters students:
+    - name: Bhanu Pratap Singh
+      period: "2025~"
+      image: /images/members/M-Bhanu.jpg
+      theme: Scan-to-BIM based embodied carbon estimation of buildings
+      email: bhanu_ps[at]ce.iitr.ac.in
+      background: M.Tech. (Geomatics), NIT Warangal
+      hobbies: Travel, Dance, Reading Books
+
+    - name: Namitha S. Reddy
+      period: "2025~"
+      image: /images/members/M-Namitha.jpg
+      theme: SAR-Optical fusion based chagen detection of urban areas
+      email: namitha_sr[at]ce.iitr.ac.in
+      background: M.Tech. (Geomatics), NIT Warangal
+      hobbies: Travel, Dance, Reading Books
+
+Lab alumni:
+  Masters:
+    - name: Sayeed Anwar
+      period: "2023-2025"
+      image: /images/members/M-Sayeed.jpg
+      theme: Spatial Correlation Network Approach to Analyze the Impact of Crop Residue Burning on Urban Air Quality Using CUPI-G Sensor Network in North-west India
+      email: sayeed_a[at]ce.iitr.ac.in
+      background: Bachelor of Planning, SPA Bhopal
+      hobbies: Swimming, Table Tennis, Badminton, Photography
+
+    - name: Avinash Mehta
+      period: "2023-2025"
+      image: /images/members/M-Avinash.jpg
+      theme: "Brick Kiln Detection and Classification Using Geospatial Datasets: A Deep Learning Approach for Environmental Monitoring"
+      email: avinash_m[at]ce.iitr.ac.in
+      background: B.Tech. (Civil Engineering), RSR RCET Bhilai
+      hobbies: Martial Arts, Travelling, Sci-fi movies
+
+    - name: Kapil Thakur 
+      period: "2023-2025"
+      image: /images/members/D-Kapil.jpg
+      theme: An End-to-End Approach to Reconstructing 3D Model using Novel View Synthesis
+      email: kapil_t1[at]ce.iitr.ac.in
+      background: B.Tech. (Civil Engineering), NIT Hamirpur
+      hobbies: Table Tennis, Chess and Photography
+
+    - name: Mansi Bisht 
+      period: "2023-2025"
+      image: /images/members/M-Mansi.jpg
+      theme: Analysis of Sight Distances at Uncontrolled Intersections using GIS and LiDAR
+      email: kapil_t1[at]ce.iitr.ac.in
+      background: .
+      hobbies: Guitar
+
+    - name: Sarvjeet Kumar
+      period: "2022-2024"
+      image: /images/members/M-Sarvjeet.jpg
+      theme: Identification of Ghost Villages in Uttarakhand using Machine Learning of NDVI Time Series
+      email: sarvjeet_k[at]ce.iitr.ac.in
+      background: B.Tech. (Civil Engineering), NSUT West Campus
+      hobbies: Swimming, Travelling
+
+  past interns:
+    - name: Aravind S
+      period: "2024/3-2024/5"
+      image: /images/members/I-Aravind.jpg
+      theme: Air quality change in urbanizing regions using LUR model
+      email: aravindmario[at]gmail[dot]com
+      background: MSc Geography II year student at Central University of Punjab

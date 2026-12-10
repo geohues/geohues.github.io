@@ -1,0 +1,127 @@
+- category: land-use
+  title: Identification of Brick Kilns using Sentinel-2 Imagery
+  image: /images/research/LU_brickkiln.PNG
+  links:
+    - label: Misra et al. 2020 ISPRS IJGI
+      url: https://www.mdpi.com/2220-9964/9/9/544
+    - label: Media coverage, Times of India
+      url: https://timesofindia.indiatimes.com/city/delhi/study-tries-to-assess-brick-kilns-impact-on-air/articleshow/79711115.cms
+
+- category: land-use
+  title: Digital Building Height extraction from open Digital Surface Models
+  image: /images/research/AW3D30_nDSM.PNG
+  links:
+    - label: Misra et al. 2018 Remote Sensing
+      url: https://www.mdpi.com/2072-4292/10/12/2008
+    - label: GitHub
+      url: https://github.com/mprakhar/DSM2DTM
+    - label: GEE App
+      url: https://prakhar.users.earthengine.app/view/urban-morphology---ludhiana
+
+- category: land-use
+  title: Mapping Urban Land-use using Building Height and Nighttime Light
+  image: /images/research/Urban_land_use.PNG
+  links:
+    - label: ResearchGate
+      url: https://www.researchgate.net/publication/333916547_A_NOVEL_TECHNIQUE_FOR_ESTIMATING_EXPANSION_OF_RESIDENTIAL_COMMERCIAL_AND_INDUSTRIAL_REGIONS_IN_INDIAN_MEGACITIES
+    - label: GEE
+      url: https://prakhar.users.earthengine.app/view/urban-morphology---ludhiana
+
+- category: land-use
+  title: Building-density and Urban Heat Island
+  image: /images/research/UHI_Dhaka.PNG
+  links:
+    - label: Rahman et al. 2020 Remote Sensing
+      url: https://www.mdpi.com/2072-4292/12/7/1191
+
+- category: land-use
+  title: Identification of Rice-crop Calendar
+  image: /images/research/Agro_Vietnam2.PNG
+  links:
+    - label: Minh et al. 2019 ISPRS IJGI
+      url: https://www.mdpi.com/2220-9964/8/5/211
+
+- category: land-use
+  title: Identification of Conformity of Urban Land-use to Zoning Regulations
+  image: /images/research/Zoning_Dhaka.PNG
+  links:
+    - label: Rahman et al. 2021 Sustainability Science
+      url: https://link.springer.com/article/10.1007%2Fs11625-021-00923-0
+
+- category: land-use
+  title: SAR and Optical cross-modality learning to identify logging
+  image: /images/research/pradeep23igarss.PNG
+  links:
+    - label: Kambhampati et al. 2023 IGARSS
+      url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10281809
+
+- category: environment
+  title: Top-down NOx emission estimation with special focus on COVID lockdown
+  image: /images/research/AQ_NOx.gif
+  links:
+    - label: Misra et al. 2021 Scientific Reports
+      url: https://www.nature.com/articles/s41598-021-87673-2
+    - label: Media coverage, Phys.org
+      url: https://phys.org/news/2021-06-natural-anthropogenic-pollutants-air.html
+
+- category: environment
+  title: Urban Air Quality PM2.5 indicator using Aerosol Optical Depth and Angstrom Exponent
+  image: /images/research/AirRGB_India_20171215.gif
+  links:
+    - label: Misra et al. 2017 Remote Sensing
+      url: http://www.mdpi.com/2072-4292/9/8/851
+
+- category: environment
+  title: Contribution of changing land-use to urban air pollution
+  image: /images/research/AQ_EI.gif
+  links:
+    - label: Misra et al. 2018 Atmosphere
+      url: https://link.springer.com/article/10.1007%2Fs11625-021-00923-0
+
+- category: environment
+  title: Land-use contribution to urban air pollution in Ho Chi Minh City
+  image: /images/research/Emission_HCM.PNG
+  links:
+    - label: Trang et al. 2021 Atmospheric Chemistry and Physics
+      url: https://acp.copernicus.org/articles/21/2795/2021/
+
+- category: environment
+  title: Remote sensing based KBDI meteorological drought index
+  image: /images/research/KBDIgif.gif
+  links:
+    - label: GEE app
+      url: https://prakhar.users.earthengine.app/view/kbdithailand
+
+- category: health
+  title: PM2.5 personal exposure mapping using portable low-cost sensors
+  image: /images/research/lowcost_PM25.PNG
+  links:
+    - label: Presentation
+      url: ./document/Mapping PM2.5 in Indian cities handout.pdf
+
+- category: health
+  title: Social sensing of resident interest in air quality and health impacts across Asian cities
+  image: /images/research/AQ_GT.PNG
+  links:
+    - label: Misra and Takeuchi 2020 International Archives of P&RS
+      url: https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/co/nli_pecora/pecora_21/manuscript_proceedings/Assessing_Population_Sensitivity_to_Urban_Air_Pollution.pdf
+    - label: Presentation
+      url: https://opac.ll.chiba-u.jp/da/curator/109294/BA64563608-22-P037.pdf
+
+- category: infrastructure
+  title: Estimating bridge construction year using NDWI time-series
+  image: /images/research/bridgeAge.png
+  links:
+    - label: Sovisoth et al. 2023 Infrastructures
+      url: https://www.mdpi.com/2412-3811/8/4/77
+
+- category: infrastructure
+  title: Detecting precursor onset and time of failure in PS point time series
+  image: /images/research/inverseVelocity.png
+  links:
+    - label: Chavhan et al. 2023 IGARSS
+      url: https://2023.ieeeigarss.org/view_paper.php?PaperNum=3858
+    - label: Global patent 1
+      url: https://patents.google.com/patent/WO2024004215A1/ja?oq=PCTJP2022026506
+    - label: Global patent 2
+      url: https://patents.google.com/patent/WO2024004216A1/ja?oq=PCTJP2022026508
