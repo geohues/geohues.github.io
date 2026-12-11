@@ -69,6 +69,24 @@ author_profile: true
 </table>
 <br>
 
+### Interns 
+<table class="members-table" width="100%">
+  <tbody>
+    {% assign doctoral_members = site.data.members["Current members"]["Intern students"] %}
+    {% for member in doctoral_members %}
+      <tr>
+        <td width="74%" class="papertext">
+          <p><strong>{{ member.name }} ({{ member.period }})</strong></p>
+          <p>Research Theme: {{ member.theme }} &nbsp; | &nbsp; Background: {{ member.background }} &nbsp;</p>
+          <!-- {% if member.hobbies %}<p>Hobbies: {{ member.hobbies }}</p>{% endif %} -->
+        </td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
+<br>
+
+
 ## Lab alumni
 ### Masters
 
@@ -97,7 +115,6 @@ author_profile: true
     {% assign past_interns = site.data.members["Lab alumni"]["past interns"] %}
     {% for member in past_interns %}
       <tr>
-        <td width="26%"><img src="{{ member.image | relative_url }}" width="60" height="60" class="papericon" alt="{{ member.name }}"></td>
         <td width="74%" class="papertext">
           <p><strong>{{ member.name }} ({{ member.period }})</strong></p>
           <p>Research Theme: {{ member.theme }}</p>

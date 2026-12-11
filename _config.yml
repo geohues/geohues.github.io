@@ -5,6 +5,10 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # `jekyll serve`. If you change this file, please restart the server process.
 
+# run the local host server 
+# paste in vs code server: 
+# bundle exec jekyll serve --config _config.yml,_config.dev.yml -l
+
 # Site Settings
 locale                   : "en-US"
 title                    : "GeoHUES"
@@ -83,8 +87,8 @@ author:
   name             : "GeoHUES Lab | Prakhar Misra"
   avatar           : "logo4large.png" # SAVED AT DESIGN.COM
   bio              : "at Geospatial Engineering Group, <br><a style='color: black;' href='https://civil.iitr.ac.in/CE?Uid=prakhar.misra'>Civil Engineering ,</a> <a style='color: black;' href='https://www.iitr.ac.in/'> IIT Roorkee,</a><br> Research Interests <br> Remote Sensing,<br> Human-Environment Impacts"
-  location         : "Roorkee, India"
-  employer         : " Indian Institute of Technology Roorkee"
+  location         : "<a style='color: black;' href='https://www.google.com/maps/place/29%C2%B051'45.4%22N+77%C2%B054'00.4%22E/@29.8625342,77.9001193,21z/data=!4m4!3m3!8m2!3d29.8626111!4d77.9001111?entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D'>Roorkee, India</a>"
+  #employer         : "Indian Institute of Technology Roorkee"
   #pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=ESzGQk0AAAAJ&hl"
   email            : "prakhar.misra[at]ce.iitr.ac.in"
@@ -96,7 +100,7 @@ author:
   #flickr           :
   #facebook         :
   #foursquare       :
-  github           : "mprakhar"
+  #github           : "mprakhar"
   #google_plus      :
   #keybase          :
   instagram        : "misraprakhar/"

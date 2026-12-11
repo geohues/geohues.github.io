@@ -51,6 +51,31 @@
     - /images/news/2026/1016-4.jfif
 
 
+
+- date: 2026-09-05
+  title: >-
+    Teacher's day Celebration at Mokahu Cafe
+  summary: >-
+    We discussed many aspects of academic and research life, and enjoyed a delicious cake and lunch together. 
+  images:
+    - /images/news/2026/0905.jfif
+
+
+
+
+
+- date: 2026-07-08
+  title: >-
+    Industry visit to Takenaka RnD center, Chiba, Japan
+  summary: >-
+    Pallavi and I visited the Takenaka RnD center in Chiba, Japan to learn about the latest developments in construction and building technologies. We had a fruitful discussion with the researchers and engineers at Takenaka about our ongoing research on Scan-to-BIM based embodied carbon estimation of buildings.
+  images:
+    - /images/news/2026/0708.jpg
+
+
+
+
+
 - date: 2026-06-16
   title: >-
     Successful completion of NPTEL Drone Surveying course
@@ -75,6 +100,12 @@
     - /images/news/2026/0430.jpg
 
 
+- date: 2025-12-26
+  title: Congratulations to Pallavi and Kapil for LOTUS fellowship!
+  summary: >-
+    Pallavi and Kapil have achieved JST sponsored LOTUS fellowship and will attend The University of Tokyo as internship students in AY 2026-27. 
+
+
 - date: 2025-12-19
   title: Congratulations to Pallavi and Prakriti at IICAQM, IIT Delhi!
   summary: >-
@@ -85,6 +116,26 @@
     - /images/news/2025/1210-2.jpg
 
 
+
+- date: 2025-11-20
+  title: Presenting at OHOW 2025, India
+  summary: >-
+    Kapil, Sayeed and Avinash presented their research at the 5th OHOW conference in India. https://ohow2025.org/
+  images:
+    - /images/news/2025/1120.jfif
+
+
+- date: 2025-09-06
+  title: Convocation ceremony 2025
+  summary: >-
+    Congratulations to Sayeed, Avinash, Kapil and Mansi for receiving their degrees at the convocation ceremony 2025!
+  images:
+    - /images/news/2025/0906-1.jpg
+    - /images/news/2025/0906-2.jpg
+    - /images/news/2025/0906-3.jpg
+    - /images/news/2025/0906-4.jpg
+
+
 - date: 2025-09-01
   title: Another book chapter from Sarvjeet's master thesis!
   summary: >-
@@ -93,6 +144,51 @@
     Changes in South and Southeast Asia, Volume 1 (pp. 181-195). CRC Press.
   images:
     - /images/news/2025/0901.jpg
+
+
+- date: 2025-02-25
+  title: Welcome party for new MTech students and MahaKumbh project researchers
+  summary: >-
+    Welcome party for Atharva, Sambhu, Udhay (MTech students) and Dr Hemant (post-doc) and Mr Shobhit (admin assistant).
+  images:
+    - /images/news/2025/0225.jpg
+
+
+
+- date: 2024-12-20
+  title: Attending IICAQM, IIT Madras
+  summary: >-
+    Sayeed and Avinash presented their research works at IICAQM, IIT Madras. 'I am pleased to share the key highlights of my first conference paper presentation at the 9th Indian International Conference on Air Quality Management (IICAQM 2024), held at IIT Madras from December 18–20, 2024. My paper, titled "A Remote Sensing Approach to Analyze the Impact of Crop Residue Burning on Urban Air Quality Using Fire Characteristics and PM2.5 to CO Ratio," was based on the findings of my M.Tech. Thesis (2024), conducted under the esteemed guidance of Dr. Prakhar Misra, Assistant Professor, IIT Roorkee. Preceding the conference, I had the opportunity to attend a Winter School on 'Receptor Modelling and Sensor Applications in Air Quality Management' held on December 16–17, 2024, which provided a valuable learning experience. The conference brought together an interdisciplinary community of researchers, academicians, policymakers, industry experts, and administrators to address critical challenges in air quality management. Discussions emphasized the pressing need for innovative mitigation strategies to combat air pollution in Indian cities such as Delhi, as well as globally. I would like to express my sincere gratitude to my supervisor, Dr. Prakhar Misra (IIT Roorkee) for giving me this opportunity. My sincere thanks to Prof. Shiva Nagendra (Chairman IICAQM, IIT Madras) and the organizers of IICAQM 2024 at IIT Madras for this enriching platform to present my research and engage in meaningful discussions with experts in the field.' (Sayeed Anwar). https://iicaqm.in/
+  images:
+    - /images/news/2024/1220-0.jfif
+    - /images/news/2024/1220-1.jpg
+    - /images/news/2024/1220-2.jpg
+
+
+
+- date: 2024-11-20
+  title: Welcome party for Prakriti
+  summary: >-
+    Welcome party for new PhD student in our group. All the best for your PhD journey, Prakriti!
+  images:
+    - /images/news/2024/1120.jpg
+
+
+
+- date: 2024-10-08
+  title: Field data collection at LPU with Prof Muramatsu, NWU
+  summary: >-
+    Collectign hyperspectral samples of Crop Residue Burning in LPU agricultural fields to improve detection from remote sensing. It is completely burnt but very small patches are half burnt and it is natural in the process of burning. Farmers try to burn the residue completely but small patches are left unburnt in large agricultural fields. We can consider  these patched as half burnt.
+  images:
+    - /images/news/2024/1008-1.jpg
+    - /images/news/2024/1008-2.jpg
+    - /images/news/2024/1008-3.jfif
+
+
+
+
+
+
 
 
 - date: 2024-08-16

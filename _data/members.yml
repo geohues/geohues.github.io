@@ -59,6 +59,27 @@ Current members:
       background: M.Tech. (Geomatics), NIT Warangal
       hobbies: Travel, Dance, Reading Books
 
+  Intern students:
+    - name: Laksh Alawdhi
+      period: "2026~"
+      #image: /images/members/M-Bhanu.jpg
+      theme: Multi-modal SAR Optical fusion for urban change detection
+      background: current B.Tech. (Civil Engineering), IIT Roorkee
+      
+
+    - name: Rudrakash Pratap Singh
+      period: "2026~"
+      #image: /images/members/M-Bhanu.jpg
+      theme: Sunshade aware path routing for pedestrians
+      background: current B.Tech. (Civil Engineering), IIT Roorkee
+      
+    - name: Vairagya Agarwal
+      period: "2026~"
+      #image: /images/members/M-Bhanu.jpg
+      theme: Scan-to-BIM based point cloud segmentation
+      background: current B.Tech. (Civil Engineering), IIT Roorkee
+      
+
 Lab alumni:
   Masters:
     - name: Sayeed Anwar
