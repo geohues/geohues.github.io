@@ -5,6 +5,7 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # `jekyll serve`. If you change this file, please restart the server process.
 
+# READ TO RUN: 
 # run the local host server 
 # paste in vs code server: 
 # bundle exec jekyll serve --config _config.yml,_config.dev.yml -l
